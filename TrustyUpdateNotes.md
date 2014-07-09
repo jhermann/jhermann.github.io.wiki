@@ -3,6 +3,8 @@
 Notes and links related to upgrading to and tweaking Ubuntu Trusty Tahr (14.04 LTS).
 
 ## Preparation
+**Make a backup.** The minimum is essential data in your home, and `/etc`. But if you're not stupid or a danger seeker, you do a regular backup of those anyway.
+
 Since PPA and other custom packages are not tested for upgrading, and you have to re-add those PPAs after the upgrade anyway, I recommand to remove them before-hand. For example, any packages containing a Python virtualenv (cf. [dh-virtualenv](https://github.com/spotify/dh-virtualenv)) have a good chance of breaking the upgrade process!
 
 To easily find them, you can do this:
@@ -23,6 +25,8 @@ What this does is disable all your custom APT sources (by moving them away), upg
 apt-get remove $(LANG="en_US.UTF-8" apt-show-versions | egrep -i "no.available.version" | cut -f1 -d' ')
 ```
 
+**Did I mention backups?**
+
 ## Things To Do After Upgrading
 The following web resources prove useful – read them and take what you deem proper for your system.
 
@@ -33,6 +37,7 @@ The following web resources prove useful – read them and take what you deem pr
 
 
 ## Other Notes
+* If you're a fan of `Avant Window Navigator` ([AWN](https://launchpad.net/awn/)), that's not really supported (yet).
 * Font package names now start with `fonts-*` instead of `ttf-*`. You might wnt to get rid of the transitional packages (`ttf-*`), if any are left.
 * If the new *Locally Integrated Menus* (LIM) don't work, try to (re-)install the `appmenu` packages: `appmenu-qt`, `appmenu-qt5`, `indicator-applet-appmenu`, `indicator-appmenu`.
 * `ffmpeg` is replaced by `avconf`; that can be changed by using the right PPA, if you're unhappy with that.
