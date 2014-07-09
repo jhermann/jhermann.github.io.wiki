@@ -47,3 +47,7 @@ The following web resources prove useful – read them and take what you deem pr
 * Font package names now start with `fonts-*` instead of `ttf-*`. You might wnt to get rid of the transitional packages (`ttf-*`), if any are left.
 * If the new *Locally Integrated Menus* (LIM) don't work, try to (re-)install the `appmenu` packages: `appmenu-qt`, `appmenu-qt5`, `indicator-applet-appmenu`, `indicator-appmenu`.
 * `ffmpeg` is replaced by `avconf`; that can be changed by using the right PPA, if you're unhappy with it.
+
+
+## More Reading Material
+* [Ubuntu 14.04 wows through subtlety](http://www.techrepublic.com/article/ubuntu-14-04-wows-through-subtlety/) – Nice write-up of the new features (e.g. `Super-W` filter as you type).
