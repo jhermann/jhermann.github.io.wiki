@@ -47,7 +47,7 @@ The following web resources prove useful – read them and take what you deem pr
 * Font package names now start with `fonts-*` instead of `ttf-*`. You might wnt to get rid of the transitional packages (`ttf-*`), if any are left.
 * If the new *Locally Integrated Menus* (LIM) don't work, try to (re-)install the `appmenu` packages: `appmenu-qt`, `appmenu-qt5`, `indicator-applet-appmenu`, `indicator-appmenu`.
 * `ffmpeg` is replaced by `avconf`; that can be changed by using the right PPA, if you're unhappy with it.
-
+* To avoid missing “Thunderbird Lightning” reminders, activate the `Window Rules` plugin in CCSM, and add an `Above` or `Maximized` rule as follows: `(class=Thunderbird) & (title=Reminder)`. This will bring any reminder to your attention, which *is* annoying (not so much for `Maximized`), but then that's the point. I'd rather have Lightning use desktop notifications, but I found no option to do so (while new mail announcements *can* generate notifications).
 
 ## More Reading Material
 * [Ubuntu 14.04 wows through subtlety](http://www.techrepublic.com/article/ubuntu-14-04-wows-through-subtlety/) – Nice write-up of the new features (e.g. `Super-W` filter as you type).
