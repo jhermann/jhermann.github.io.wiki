@@ -23,9 +23,21 @@ What this does is disable all your custom APT sources (by moving them away), upg
 apt-get remove $(LANG="en_US.UTF-8" apt-show-versions | egrep -i "no.available.version" | cut -f1 -d' ')
 ```
 
+## Things To Do After Upgrading
+The following web resources prove useful – read them and take what you deem proper for your system.
+
+* [Upgrade How-To](http://www.noobslab.com/2014/04/upgrade-to-ubuntu-1404-trusty-tahr-from.html) (Noobs LAB)
+* [10 Things To Do After…](http://www.webupd8.org/2014/04/10-things-to-do-after-installing-ubuntu.html) (Web Upd8)
+* [Things To Do After…](http://smashingweb.info/things-to-do-after-installing-ubuntu-14-04-lts-for-perfect-desktop/) (Smashing Web)
+  * `Pepper Flash Player` tip for `Chromium`; also how to get `Chrome`
+
+
+## Other Notes
+* Font package names now start with `fonts-*` instead of `ttf-*`. You might wnt to get rid of the transitional packages (`ttf-*`), if any are left.
+* If the new *Locally Integrated Menus* (LIM) don't work, try to (re-)install the `appmenu` packages: `appmenu-qt`, `appmenu-qt5`, `indicator-applet-appmenu`, `indicator-appmenu`.
+* `ffmpeg` is replaced by `avconf`; that can be changed by using the right PPA, if you're unhappy with that.
+
+
 ## Links
 + [Official Release Notes](https://wiki.ubuntu.com/TrustyTahr/ReleaseNotes)
-* http://www.noobslab.com/2014/04/upgrade-to-ubuntu-1404-trusty-tahr-from.html
-* http://www.webupd8.org/2014/04/10-things-to-do-after-installing-ubuntu.html
-* http://smashingweb.info/things-to-do-after-installing-ubuntu-14-04-lts-for-perfect-desktop/
 * https://lowtechlinux.wordpress.com/2014/04/19/ubuntu-trust-tahr-themes/
