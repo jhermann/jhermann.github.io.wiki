@@ -11,7 +11,7 @@ Links:
 ## Preparation
 **Make a backup.** The minimum is essential data in your home, and `/etc`. But if you're not stupid or a danger seeker, you do a regular backup of those anyway.
 
-Since PPA and other custom packages are not tested for upgrading, and you have to re-add those PPAs after the upgrade anyway, I recommand to remove them before-hand. For example, any packages containing a Python virtualenv (cf. [dh-virtualenv](https://github.com/spotify/dh-virtualenv)) have a good chance of breaking the upgrade process!
+Since PPA and other custom packages are not tested for upgrading, and you have to re-add those PPAs after the upgrade anyway, I recommend to remove them before-hand. For example, any packages containing a Python virtualenv (cf. [dh-virtualenv](https://github.com/spotify/dh-virtualenv)) have a good chance of breaking the upgrade process!
 
 To easily find them, you can do this:
 
@@ -24,7 +24,7 @@ apt-get update
 LANG="en_US.UTF-8" apt-show-versions | egrep -i "no.available.version"
 ```
 
-What this does is disable all your custom APT sources (by moving them away), upgrading the DPKG database, and then lists all packages that have no installation source. Browse through that list (also save a copy somewhere), and remove everything or what you think should be removed.
+What this does is disable all your custom APT sources (by moving them away) and reflecting that in the database, and then lists all packages that have no installation source. Browse through that list (also save a copy somewhere), and remove everything or what you think should be removed.
 
 ```sh
 # Clean out any custom packages (this will list them, and prompt you for approval)
@@ -46,4 +46,4 @@ The following web resources prove useful – read them and take what you deem pr
 * If you're a fan of `Avant Window Navigator` ([AWN](https://launchpad.net/awn/)), that's not really supported (yet).
 * Font package names now start with `fonts-*` instead of `ttf-*`. You might wnt to get rid of the transitional packages (`ttf-*`), if any are left.
 * If the new *Locally Integrated Menus* (LIM) don't work, try to (re-)install the `appmenu` packages: `appmenu-qt`, `appmenu-qt5`, `indicator-applet-appmenu`, `indicator-appmenu`.
-* `ffmpeg` is replaced by `avconf`; that can be changed by using the right PPA, if you're unhappy with that.
+* `ffmpeg` is replaced by `avconf`; that can be changed by using the right PPA, if you're unhappy with it.
