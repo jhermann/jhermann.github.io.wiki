@@ -2,6 +2,12 @@
 
 Notes and links related to upgrading to and tweaking Ubuntu Trusty Tahr (14.04 LTS).
 
+Links:
+
+* [Official Release Notes](https://wiki.ubuntu.com/TrustyTahr/ReleaseNotes)
+* [Upgrade How-To](http://www.noobslab.com/2014/04/upgrade-to-ubuntu-1404-trusty-tahr-from.html) (Noobs LAB)
+
+
 ## Preparation
 **Make a backup.** The minimum is essential data in your home, and `/etc`. But if you're not stupid or a danger seeker, you do a regular backup of those anyway.
 
@@ -30,10 +36,10 @@ apt-get remove $(LANG="en_US.UTF-8" apt-show-versions | egrep -i "no.available.v
 ## Things To Do After Upgrading
 The following web resources prove useful – read them and take what you deem proper for your system.
 
-* [Upgrade How-To](http://www.noobslab.com/2014/04/upgrade-to-ubuntu-1404-trusty-tahr-from.html) (Noobs LAB)
 * [10 Things To Do After…](http://www.webupd8.org/2014/04/10-things-to-do-after-installing-ubuntu.html) (Web Upd8)
 * [Things To Do After…](http://smashingweb.info/things-to-do-after-installing-ubuntu-14-04-lts-for-perfect-desktop/) (Smashing Web)
   * `Pepper Flash Player` tip for `Chromium`; also how to get `Chrome`
+* [The Best Themes…](https://lowtechlinux.wordpress.com/2014/04/19/ubuntu-trust-tahr-themes/) – “*Ambiance Crunchy Blue*” ♥
 
 
 ## Other Notes
@@ -41,8 +47,3 @@ The following web resources prove useful – read them and take what you deem pr
 * Font package names now start with `fonts-*` instead of `ttf-*`. You might wnt to get rid of the transitional packages (`ttf-*`), if any are left.
 * If the new *Locally Integrated Menus* (LIM) don't work, try to (re-)install the `appmenu` packages: `appmenu-qt`, `appmenu-qt5`, `indicator-applet-appmenu`, `indicator-appmenu`.
 * `ffmpeg` is replaced by `avconf`; that can be changed by using the right PPA, if you're unhappy with that.
-
-
-## Links
-+ [Official Release Notes](https://wiki.ubuntu.com/TrustyTahr/ReleaseNotes)
-* https://lowtechlinux.wordpress.com/2014/04/19/ubuntu-trust-tahr-themes/
