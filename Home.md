@@ -1,3 +1,3 @@
 Welcome to the jhermann.github.io wiki!
 
-* TrustyUpdateNotes
+* [Trusty Update Notes](https://github.com/jhermann/jhermann.github.io/wiki/TrustyUpdateNotes)
