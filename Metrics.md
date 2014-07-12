@@ -1,9 +1,15 @@
 ## Data Stores
+### InfluxDB
 * https://github.com/influxdb/influxdb (Go, MIT licensed)
   * HTTP API, SQL-like queries, plenty of client libs
   * CLI tools / Grafana, Tasseo / StatsD, CollectD, FluentD, Sensu
   * Uses LevelDB
   * https://github.com/influxdb/influxdb.org
+
+DEB defaults:
+* Config: `/opt/influxdb/shared/config.toml`
+* Log: `/opt/influxdb/shared/log.txt`
+
 
 ## Dashboards
 
