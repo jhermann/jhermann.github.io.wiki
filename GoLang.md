@@ -1,6 +1,7 @@
 ## Resources
 
 * [Awesome Go](https://github.com/avelino/awesome-go#awesome-go)
+* [“The Go Language Gophers” PPA](https://launchpad.net/~gophers/+archive/ubuntu/go)
 
 
 ## Blogs / Articles
