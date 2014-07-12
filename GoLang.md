@@ -1,0 +1,8 @@
+## Resources
+
+* [Awesome Go](https://github.com/avelino/awesome-go#awesome-go)
+
+
+## Blogs / Articles
+
+* [Golang on Debian Wheezy](http://www.extellisys.com/articles/golang-on-debian-wheezy) – How to do a developer installation of Go, and organize your code into projects
