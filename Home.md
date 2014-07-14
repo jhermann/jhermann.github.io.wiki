@@ -6,6 +6,7 @@ Welcome to the jhermann.github.io wiki!
 *Tools / Coding*
 * [Go](https://github.com/jhermann/jhermann.github.io/wiki/GoLang)
 * [Hg](https://github.com/jhermann/jhermann.github.io/wiki/MercurialHg)
+* [Puppet](https://github.com/jhermann/jhermann.github.io/wiki/Puppet)
 
 *Misc*
 * [Trusty Update Notes](https://github.com/jhermann/jhermann.github.io/wiki/TrustyUpdateNotes)
