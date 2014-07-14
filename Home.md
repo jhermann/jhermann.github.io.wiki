@@ -9,3 +9,8 @@ Welcome to the jhermann.github.io wiki!
 
 *Misc*
 * [Trusty Update Notes](https://github.com/jhermann/jhermann.github.io/wiki/TrustyUpdateNotes)
+
+*List of Lists*
+* [sindresorhus/awesome](https://github.com/sindresorhus/awesome)
+* [jnv/lists](https://github.com/jnv/lists)
+* [bayandin/awesome-awesomeness](https://github.com/bayandin/awesome-awesomeness)
