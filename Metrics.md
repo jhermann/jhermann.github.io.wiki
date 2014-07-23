@@ -30,8 +30,8 @@ DEB defaults:
 
 ## Alerting / Processing
 * http://codeascraft.com/2013/06/11/introducing-kale/
-  * https://github.com/etsy/skyline
-  * https://github.com/etsy/oculus
+  * https://github.com/etsy/skyline (Python, MIT)
+  * https://github.com/etsy/oculus (Ruby, MIT)
 
 * https://github.com/wayfair/Graphite-Tattle (LAMP + Graphite|Ganglia)
 
