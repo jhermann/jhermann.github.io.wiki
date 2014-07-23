@@ -42,4 +42,4 @@ DEB defaults:
 * https://github.com/obfuscurity/tasseo (Ruby, 3-clause BSD)
 * https://github.com/obfuscurity/dusk (Cubism/D3, Graphite only, Ruby, MIT)
   * https://github.com/square/cubism
-
+* https://github.com/hakobera/influga
