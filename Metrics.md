@@ -1,3 +1,10 @@
+## Talks'n Stuff
+* https://www.usenix.org/conference/lisa13/working-theory-monitoring
+* http://www.slideshare.net/quipo/monitoring-at-scale-intuitive-dashboard-design
+
+* http://blog.dataloop.io/2014/04/26/collecting-metrics/
+
+
 ## Data Stores
 ### InfluxDB
 * https://github.com/influxdb/influxdb (Go, MIT licensed)
@@ -9,6 +16,12 @@
 DEB defaults:
 * Config: `/opt/influxdb/shared/config.toml`
 * Log: `/opt/influxdb/shared/log.txt`
+
+
+## Alerting / Processing
+* http://codeascraft.com/2013/06/11/introducing-kale/
+  * https://github.com/etsy/skyline
+  * https://github.com/etsy/oculus
 
 
 ## Dashboards
