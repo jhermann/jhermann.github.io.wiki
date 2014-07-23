@@ -8,7 +8,7 @@
 * StatsD, collectd, …
 * https://github.com/BrightcoveOS/Diamond (Python, MIT)
   * Graphite + [pluggable handlers](https://github.com/BrightcoveOS/Diamond/wiki/Handlers)
-  * 1k hosts, 3M points / min)
+  * 1k hosts, 3M points / min
 * http://github.hubspot.com/bucky/ (webapp performance @ browser)
 
 ## Data Stores
