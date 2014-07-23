@@ -15,6 +15,7 @@
 ### InfluxDB
 * https://github.com/influxdb/influxdb (Go, MIT licensed)
   * HTTP API, SQL-like queries, plenty of client libs
+  * Multiple protocols, **including Carbon** (i.e. Graphite)
   * CLI tools / Grafana, Tasseo / StatsD, CollectD, FluentD, Sensu
   * Uses LevelDB
   * https://github.com/influxdb/influxdb.org
