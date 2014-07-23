@@ -4,6 +4,12 @@
 
 * http://blog.dataloop.io/2014/04/26/collecting-metrics/
 
+## Collection
+* StatsD, collectd, …
+* https://github.com/BrightcoveOS/Diamond (Python, MIT)
+  * Graphite + [pluggable handlers](https://github.com/BrightcoveOS/Diamond/wiki/Handlers)
+  * 1k hosts, 3M points / min)
+* http://github.hubspot.com/bucky/ (webapp performance @ browser)
 
 ## Data Stores
 ### InfluxDB
@@ -22,6 +28,8 @@ DEB defaults:
 * http://codeascraft.com/2013/06/11/introducing-kale/
   * https://github.com/etsy/skyline
   * https://github.com/etsy/oculus
+
+* https://github.com/wayfair/Graphite-Tattle (LAMP + Graphite|Ganglia)
 
 
 ## Dashboards
