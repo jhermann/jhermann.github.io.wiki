@@ -3,6 +3,7 @@
 * http://blog.dataloop.io/2014/04/26/collecting-metrics/
 * http://dieter.plaetinck.be/monitorama-pdx-metrics20.html
 
+* [Metrics 2.0 & Graph-Explorer](https://vimeo.com/87194301) (02/2014)
 * https://www.usenix.org/conference/lisa13/working-theory-monitoring
 * http://www.slideshare.net/quipo/monitoring-at-scale-intuitive-dashboard-design
 
