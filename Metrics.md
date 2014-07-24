@@ -22,7 +22,7 @@
   * Multiple protocols, **including Carbon** (i.e. Graphite)
   * CLI tools / Grafana, Tasseo / StatsD, CollectD, FluentD, Sensu
   * Uses LevelDB
-  * https://github.com/influxdb/influxdb.org
+  * [GitHub](https://github.com/influxdb/influxdb.org), [Google Group](https://groups.google.com/forum/#!forum/influxdb), [Freenode](irc://irc.freenode.net/#influxdb)
 
 DEB defaults:
 * Config: `/opt/influxdb/shared/config.toml`
