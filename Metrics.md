@@ -28,6 +28,11 @@ DEB defaults:
 * Log: `/opt/influxdb/shared/log.txt`
 
 
+## Events / Error Aggregation
+* https://github.com/Dieterbe/anthracite
+* https://github.com/getsentry/sentry
+
+
 ## Alerting / Processing
 * http://codeascraft.com/2013/06/11/introducing-kale/
   * https://github.com/etsy/skyline (Python, MIT)
