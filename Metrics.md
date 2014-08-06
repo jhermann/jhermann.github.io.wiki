@@ -1,4 +1,5 @@
 ## Talks'n Stuff
+* https://github.com/monitoringsucks
 * http://likens.us/deploying-influxdb-to-replace-graphite.html
 * http://blog.dataloop.io/2014/04/26/collecting-metrics/
 * http://dieter.plaetinck.be/monitorama-pdx-metrics20.html
