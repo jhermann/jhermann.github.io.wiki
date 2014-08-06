@@ -35,6 +35,8 @@ DEB defaults:
 
 
 ## Alerting / Processing
+* https://hekad.readthedocs.org/en/latest/ (Go)
+
 * http://codeascraft.com/2013/06/11/introducing-kale/
   * https://github.com/etsy/skyline (Python, MIT)
   * https://github.com/etsy/oculus (Ruby, MIT)
