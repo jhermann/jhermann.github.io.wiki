@@ -2,6 +2,7 @@
 * http://likens.us/deploying-influxdb-to-replace-graphite.html
 * http://blog.dataloop.io/2014/04/26/collecting-metrics/
 * http://dieter.plaetinck.be/monitorama-pdx-metrics20.html
+* https://gist.github.com/bf4/8552465
 
 * [Metrics 2.0 & Graph-Explorer](https://vimeo.com/87194301) (02/2014)
 * https://www.usenix.org/conference/lisa13/working-theory-monitoring
