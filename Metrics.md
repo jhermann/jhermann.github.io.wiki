@@ -53,3 +53,4 @@ DEB defaults:
 * https://github.com/obfuscurity/dusk (Cubism/D3, Graphite only, Ruby, MIT)
   * https://github.com/square/cubism
 * https://github.com/hakobera/influga (Node.js, MIT; designed for InfluxDB)
+* https://github.com/facette/facette (Go, BSD, InfluxDB, **ALPHA**)
