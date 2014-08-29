@@ -34,6 +34,7 @@ DEB defaults:
 ## Events / Error Aggregation
 * https://github.com/Dieterbe/anthracite
 * https://github.com/getsentry/sentry
+* http://www.timesketch.org/screenshots
 
 
 ## Alerting / Processing
