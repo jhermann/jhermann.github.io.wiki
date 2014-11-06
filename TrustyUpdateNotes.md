@@ -6,6 +6,7 @@ Links:
 
 * [Official Release Notes](https://wiki.ubuntu.com/TrustyTahr/ReleaseNotes)
 * [Upgrade How-To](http://www.noobslab.com/2014/04/upgrade-to-ubuntu-1404-trusty-tahr-from.html) (Noobs LAB)
+* https://fixubuntu.com/
 
 
 ## Preparation
