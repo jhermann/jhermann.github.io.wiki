@@ -11,3 +11,7 @@ This is what you need:
  * optional: audio cable
 
 Comes to about €87 without the cables.
+
+## Hardware References
+
+ * [Model B+ 3.5mm Audio/Video Jack](http://www.raspberrypi-spy.co.uk/2014/07/raspberry-pi-model-b-3-5mm-audiovideo-jack/)
