@@ -8,7 +8,7 @@ This is what you need:
  * Micro SD card (4GiB or bigger; e.g. Transcend Micro SDHC 16GB)
  * network cable and/or Wi-fi USB adapter (e.g. EDIMAX EW-7811UN, 150 Mbit/s, IEEE802.11b/g/n)
  * USB keyboard + mouse, or a Logitech K400 / K820 / K830
- * optional: case (make sure it fits a PI2 or can modded to fit, e.g. One Nine Design for Model B+)
+ * optional: case (make sure it fits a PI2 or can be modded to fit, e.g. One Nine Design for Model B+)
  * optional: audio cable
 
 Comes to about €87 with Wi-fi + case, and without the cables and input devices.
