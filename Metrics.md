@@ -10,7 +10,7 @@
 * [Metrics 2.0 & Graph-Explorer](https://vimeo.com/87194301) (02/2014)
 * https://www.usenix.org/conference/lisa13/working-theory-monitoring
 * http://www.slideshare.net/quipo/monitoring-at-scale-intuitive-dashboard-design
-
+* https://www.icinga.org/icinga/icinga-2/why-icinga-2/
 
 ## Collection
 * StatsD, collectd, …
