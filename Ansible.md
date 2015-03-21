@@ -16,7 +16,7 @@ This installs a tagged release candidate into its own virtualenv:
 
 ```sh
 # Get shallow working copy (single branch in detached state)
-tag="v1.9.0-0.1.rc1"
+tag="v1.9.0-0.2.rc2"
 git clone "https://github.com/ansible/ansible.git" --branch "$tag" --single-branch "ansible-$tag"
 cd "ansible-$tag"
 git submodule update --init --recursive
@@ -24,8 +24,9 @@ git submodule update --init --recursive
 # Create virtualenv
 /usr/bin/virtualenv .venv/ansible
 . .venv/ansible/bin/activate
-pip install nose mock passlib # tests
-sed -i~ -r -e "s~'ansible': 'lib/ansible'~'': 'lib'~" setup.py 
+pip install -r test-requirements.txt
+##pip install nose mock passlib # tests
+##sed -i~ -r -e "s~'ansible': 'lib/ansible'~'': 'lib'~" setup.py 
 python setup.py develop -U
 
 # Give it a spin
