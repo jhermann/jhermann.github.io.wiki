@@ -24,9 +24,7 @@ git submodule update --init --recursive
 # Create virtualenv
 /usr/bin/virtualenv .venv/ansible
 . .venv/ansible/bin/activate
-pip install -r test-requirements.txt
-##pip install nose mock passlib # tests
-##sed -i~ -r -e "s~'ansible': 'lib/ansible'~'': 'lib'~" setup.py 
+pip install -r "test-requirements.txt"
 python setup.py develop -U
 
 # Give it a spin
