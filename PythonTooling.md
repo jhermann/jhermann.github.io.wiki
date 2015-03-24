@@ -1,5 +1,7 @@
 # Python Essential Tooling
 
+See also [Awesome Python](https://github.com/vinta/awesome-python#awesome-python).
+
 ## Build Tools
 
  * [virtualenv](https://virtualenv.pypa.io/) – A tool to create isolated Python environments, that has its own installation directories, and that doesn’t share libraries with other virtualenv environments (and optionally doesn’t access the globally installed libraries either).
