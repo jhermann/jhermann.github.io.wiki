@@ -5,6 +5,9 @@ Welcome to the jhermann.github.io wiki!
 * [Raspberry PI](https://github.com/jhermann/jhermann.github.io/wiki/RaspberryPI)
 
 *Tools / Coding*
+* [Python](https://github.com/jhermann/jhermann.github.io/wiki/PythonLang)
+  * [Python Essential Tooling](https://github.com/jhermann/jhermann.github.io/wiki/PythonTooling)
+  * [Python Essential Packages](https://github.com/jhermann/jhermann.github.io/wiki/PythonPackages)
 * [Go](https://github.com/jhermann/jhermann.github.io/wiki/GoLang)
 * [Hg](https://github.com/jhermann/jhermann.github.io/wiki/MercurialHg)
 * [Ansible](https://github.com/jhermann/jhermann.github.io/wiki/Ansible)
