@@ -8,6 +8,7 @@ Welcome to the jhermann.github.io wiki!
 * [Python](https://github.com/jhermann/jhermann.github.io/wiki/PythonLang)
   * [Python Essential Tooling](https://github.com/jhermann/jhermann.github.io/wiki/PythonTooling)
   * [Python Essential Packages](https://github.com/jhermann/jhermann.github.io/wiki/PythonPackages)
+  * [Python Testing Tools, Tips & Tricks](https://github.com/jhermann/jhermann.github.io/wiki/PythonTesting)
 * [Go](https://github.com/jhermann/jhermann.github.io/wiki/GoLang)
 * [Hg](https://github.com/jhermann/jhermann.github.io/wiki/MercurialHg)
 * [Ansible](https://github.com/jhermann/jhermann.github.io/wiki/Ansible)
