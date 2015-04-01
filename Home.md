@@ -14,6 +14,9 @@ Welcome to the jhermann.github.io wiki!
 * [Ansible](https://github.com/jhermann/jhermann.github.io/wiki/Ansible)
 * [Puppet](https://github.com/jhermann/jhermann.github.io/wiki/Puppet)
 
+*Web Development*
+* [Design Resources](https://github.com/jhermann/jhermann.github.io/wiki/WebDesignResources)
+
 *Misc*
 * [Trusty Update Notes](https://github.com/jhermann/jhermann.github.io/wiki/TrustyUpdateNotes)
 
