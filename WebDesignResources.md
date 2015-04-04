@@ -6,6 +6,9 @@
 * [The Noun Project](https://thenounproject.com/)
 * [UX Repo](http://uxrepo.com/)
 
+### Web Fonts
+* https://edgewebfonts.adobe.com/
+
 ### Other Sites
 * http://designopen.org/
 
