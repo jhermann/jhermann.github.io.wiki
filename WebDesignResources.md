@@ -5,6 +5,7 @@
 ### Searchable Icon Sets
 * [The Noun Project](https://thenounproject.com/)
 * [UX Repo](http://uxrepo.com/)
+* http://www.easyicon.net/
 
 ### Web Fonts
 * https://edgewebfonts.adobe.com/
