@@ -2,6 +2,9 @@
 
 ## Sites
 
+## Know-How
+* https://github.com/bendc/frontend-guidelines
+
 ### Searchable Icon Sets
 * [The Noun Project](https://thenounproject.com/)
 * [UX Repo](http://uxrepo.com/)
