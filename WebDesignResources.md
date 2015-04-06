@@ -12,6 +12,7 @@
 
 ### Web Fonts
 * https://edgewebfonts.adobe.com/
+* https://github.com/google/fonts
 
 ### Other Sites
 * http://designopen.org/
