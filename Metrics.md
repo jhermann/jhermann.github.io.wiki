@@ -41,6 +41,7 @@ DEB defaults:
 
 ## Alerting / Processing
 * https://hekad.readthedocs.org/en/latest/ (Go)
+* https://github.com/yahoo/egads (Java) – Extendible Generic Anomaly Detection System
 
 * http://codeascraft.com/2013/06/11/introducing-kale/
   * https://github.com/etsy/skyline (Python, MIT)
