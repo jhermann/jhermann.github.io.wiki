@@ -1,5 +1,9 @@
-## Talks'n Stuff
+## Overview / Other Lists
 * https://github.com/monitoringsucks
+* https://www.bigpanda.io/monitoringscape/
+* https://github.com/kahun/awesome-sysadmin#monitoring
+
+## Talks'n Stuff
 * http://codahale.com/codeconf-2011-04-09-metrics-metrics-everywhere.pdf
 * http://likens.us/deploying-influxdb-to-replace-graphite.html
 * http://blog.dataloop.io/2014/04/26/collecting-metrics/
