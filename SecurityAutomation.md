@@ -1,9 +1,22 @@
 # Security Automation
 
+## Blogs etc.
+* [Security for Continuous Integration](http://www.hugeinc.com/ideas/perspective/continuous-security) (03/2015)
+
 ## Other Lists
+* https://github.com/sbilly/awesome-security
+* https://github.com/paragonie/awesome-appsec
+
+## Harnesses / Test Runners
+* [mittn](https://github.com/F-Secure/mittn) – Security test tool runner for test automation in CI.
+* [gauntlt](https://github.com/gauntlt/gauntlt) – A ruggedization framework that embodies the principle "be mean to your code".
 
 ## Static Analysis
 
 ## (Web) Appplication Security
+* [BDD Security](https://github.com/continuumsecurity/bdd-security) – Automated Security Tests for Web Applications.
+* [OWASP OWTF](https://github.com/owtf/owtf) – The Offensive (Web) Testing Framework is an OWASP+PTES-focused project that unites great tools and makes pen testing more efficient.
+* [OWASP ZAP](https://github.com/zaproxy/zaproxy/) – Zed Attack Proxy, an easy to use integrated penetration testing tool for finding vulnerabilities in web applications.
+* [Arachni](https://github.com/Arachni/arachni) – Web Application Security Scanner Framework.
 
 ## Network Scans
