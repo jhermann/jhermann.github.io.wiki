@@ -2,6 +2,7 @@ Welcome to the jhermann.github.io wiki!
 
 *Technology*
 * [Metrics](https://github.com/jhermann/jhermann.github.io/wiki/Metrics)
+* [Security Automation](https://github.com/jhermann/jhermann.github.io/wiki/SecurityAutomation)
 * [Raspberry PI](https://github.com/jhermann/jhermann.github.io/wiki/RaspberryPI)
 
 *Tools / Coding*
