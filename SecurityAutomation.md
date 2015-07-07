@@ -10,6 +10,7 @@
 ## Harnesses / Test Runners
 * [mittn](https://github.com/F-Secure/mittn) – Security test tool runner for test automation in CI.
 * [gauntlt](https://github.com/gauntlt/gauntlt) – A ruggedization framework that embodies the principle "be mean to your code".
+* [Mozilla Minion](https://github.com/mozilla/minion) – A security testing framework to bridge the gap between developers and security testers.
 
 ## Static Analysis
 
