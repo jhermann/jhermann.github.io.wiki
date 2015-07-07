@@ -1,7 +1,7 @@
 # Security Automation
 
 ## Blogs etc.
-* [Security for Continuous Integration](http://www.hugeinc.com/ideas/perspective/continuous-security) (03/2015)
+* [Security for Continuous Integration](http://www.hugeinc.com/ideas/perspective/continuous-security) – Automated testing in a world of "evil users" (03/2015)
 
 ## Other Lists
 * https://github.com/sbilly/awesome-security
