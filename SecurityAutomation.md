@@ -20,5 +20,6 @@
 * [OWASP OWTF](https://github.com/owtf/owtf) – The Offensive (Web) Testing Framework is an OWASP+PTES-focused project that unites great tools and makes pen testing more efficient.
 * [OWASP ZAP](https://github.com/zaproxy/zaproxy/) – Zed Attack Proxy, an easy to use integrated penetration testing tool for finding vulnerabilities in web applications.
 * [Arachni](https://github.com/Arachni/arachni) – Web Application Security Scanner Framework.
+* [Prodder](https://github.com/garethr/prodder) – An opinionated test suite focused on generally applicable web application security rules.
 
 ## Network Scans
