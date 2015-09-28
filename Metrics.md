@@ -3,6 +3,11 @@
 * https://www.bigpanda.io/monitoringscape/
 * https://github.com/kahun/awesome-sysadmin#monitoring
 
+## Specs
+
+ * http://metrics20.org/spec/
+ * https://github.com/b/statsd_spec
+
 ## Talks'n Stuff
 * http://codahale.com/codeconf-2011-04-09-metrics-metrics-everywhere.pdf
 * http://likens.us/deploying-influxdb-to-replace-graphite.html
