@@ -5,8 +5,9 @@
 
 ## Specs
 
- * http://metrics20.org/spec/
- * https://github.com/b/statsd_spec
+* http://metrics20.org/spec/
+* https://github.com/b/statsd_spec
+* https://github.com/vektra/logging-fields
 
 ## Talks'n Stuff
 * http://codahale.com/codeconf-2011-04-09-metrics-metrics-everywhere.pdf
