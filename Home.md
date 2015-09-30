@@ -3,6 +3,7 @@ Welcome to the jhermann.github.io wiki!
 *Technology*
 * [Metrics](https://github.com/jhermann/jhermann.github.io/wiki/Metrics)
 * [Security Automation](https://github.com/jhermann/jhermann.github.io/wiki/SecurityAutomation)
+* [Crypto Vaults](https://github.com/jhermann/jhermann.github.io/wiki/CryptoVaults)
 * [Raspberry PI](https://github.com/jhermann/jhermann.github.io/wiki/RaspberryPI)
 
 *Tools / Coding*
