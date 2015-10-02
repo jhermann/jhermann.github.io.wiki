@@ -1,6 +1,14 @@
 ## Implementations
 
-* https://github.com/hashicorp/vault
+* https://github.com/hashicorp/vault / https://vaultproject.io/
+  * golang, free, open source
+  * multiple backends (SQL, Consul, Cassandra, …)
+  * persisted data is encrypted
+  * access control policies
+  * leases for time-limited granting of permissions
+  * (replicated) audit logs
+  * CLI + HTTP API
+  * can be used as an encryption service for app data
 * https://github.com/square/keywhiz
 * SCM encryption:
   * https://github.com/StackExchange/blackbox
