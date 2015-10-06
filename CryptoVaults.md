@@ -3,7 +3,7 @@
 * https://github.com/hashicorp/vault / https://vaultproject.io/
   * golang, free, open source, single binary distribution
   * support via IRC, Google groups, and GitHub issues
-  * multiple persistence backends (SQL, Consul, Cassandra, …)
+  * multiple persistence backends (SQL, Consul, etcd, ZooKeeper, Cassandra, …)
     * if using Consul, connect Vault to a local agent
   * persisted data is encrypted
   * access control policies
