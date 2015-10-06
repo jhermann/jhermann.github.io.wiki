@@ -10,6 +10,7 @@
   * leases for time-limited granting of permissions
   * (replicated) audit logs
   * CLI + HTTP API
+  * *dynamic credentials* via secrets backends for common services
   * can be used as an encryption service for app data
   * use  [Vault vs. Other Software](https://vaultproject.io/intro/vs/index.html) to get an idea where Vault fits in
   * Puppet integration: [jsok/puppet-vault](https://github.com/jsok/puppet-vault) and [jsok/hiera-vault](https://github.com/jsok/hiera-vault)
