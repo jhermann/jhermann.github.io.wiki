@@ -12,6 +12,7 @@
   * CLI + HTTP API
   * can be used as an encryption service for app data
   * use  [Vault vs. Other Software](https://vaultproject.io/intro/vs/index.html) to get an idea where Vault fits in
+  * Puppet integration: [jsok/puppet-vault](https://github.com/jsok/puppet-vault) and [jsok/hiera-vault](https://github.com/jsok/hiera-vault)
 * https://github.com/square/keywhiz
   * REST and FUSE for client access
   * [Vault vs. KeyWhiz](https://vaultproject.io/intro/vs/keywhiz.html)
