@@ -39,6 +39,7 @@
   * Uses LevelDB
   * [GitHub](https://github.com/influxdb/influxdb.org), [Google Group](https://groups.google.com/forum/#!forum/influxdb), [Freenode](irc://irc.freenode.net/#influxdb)
 * https://github.com/influxdb/telegraf
+* https://github.com/influxdata/kapacitor
 
 DEB defaults:
 * Config: `/opt/influxdb/shared/config.toml`
@@ -54,6 +55,7 @@ DEB defaults:
 ## Alerting / Processing
 * https://hekad.readthedocs.org/en/latest/ (Go)
 * https://github.com/yahoo/egads (Java) – Extendible Generic Anomaly Detection System
+* https://github.com/influxdata/kapacitor (Go)
 
 * http://codeascraft.com/2013/06/11/introducing-kale/
   * https://github.com/etsy/skyline (Python, MIT)
