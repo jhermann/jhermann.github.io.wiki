@@ -2,6 +2,7 @@
 
 [Hovercraft!](https://github.com/regebro/hovercraft)
 is a tool to make "impress.js" presentations from reStructuredText.
+See its [documentation](https://hovercraft.readthedocs.org) for more.
 
 ## Installation on Trusty
 
