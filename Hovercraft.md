@@ -1,0 +1,14 @@
+# Hovercraft!
+
+[Hovercraft!](https://github.com/regebro/hovercraft)
+is a tool to make "impress.js" presentations from reStructuredText.
+
+## Installation on Trusty
+
+```sh
+sudo apt-get install python3.4-venv python3-setuptools python3-pkg-resources
+mkdir -p ~/.local/virtualenvs; cd  ~/.local/virtualenvs
+pyvenv-3.4 hovercraft; cd hovercraft
+bin/pip install -U pip
+pip install hovercraft
+```
