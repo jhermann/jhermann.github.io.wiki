@@ -12,4 +12,6 @@ mkdir -p ~/.local/virtualenvs; cd  ~/.local/virtualenvs
 pyvenv-3.4 hovercraft; cd hovercraft
 bin/pip install -U pip
 bin/pip install hovercraft
+ln -s ../.local/virtualenvs/hovercraft/bin/{hovercraft,watchmedo} ~/bin
+
 ```
