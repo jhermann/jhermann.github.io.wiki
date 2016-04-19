@@ -1,6 +1,7 @@
 # Security Automation
 
 ## Blogs etc.
+* [Taking AppSec to 11](http://www.slideshare.net/mtesauro/taking-appsec-to-11-bsides-austin-2016) (2016/04)
 * [Security for Continuous Integration](http://www.hugeinc.com/ideas/perspective/continuous-security) – Automated testing in a world of "evil users" (03/2015)
 
 ## Other Lists
