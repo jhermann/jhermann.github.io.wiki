@@ -22,6 +22,7 @@ Welcome to the jhermann.github.io wiki!
 * [Design Resources](https://github.com/jhermann/jhermann.github.io/wiki/WebDesignResources)
 
 *Misc*
+* [Xenial Update Notes](https://github.com/jhermann/jhermann.github.io/wiki/XenialUpdateNotes)
 * [Trusty Update Notes](https://github.com/jhermann/jhermann.github.io/wiki/TrustyUpdateNotes)
 
 *List of Lists*
