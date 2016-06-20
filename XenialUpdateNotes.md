@@ -7,12 +7,12 @@ Links:
 
 * [Official Release Notes](https://wiki.ubuntu.com/XenialXerus/ReleaseNotes)
 * [Upgrade How-To](http://www.noobslab.com/2016/04/how-to-upgrade-to-ubuntu-1604-xenial.html) (Noobs LAB)
-* https://fixubuntu.com/
 
 
 ## After-Install Work
 
 * External checklists (decide yourself which points apply for you):
+  * https://fixubuntu.com/
   * http://www.webupd8.org/2016/04/things-to-do-after-installing-ubuntu-1604-lts-xenial-xerus.html
   * https://itsfoss.com/things-to-do-after-installing-ubuntu-16-04/
   * https://sites.google.com/site/easylinuxtipsproject/first
