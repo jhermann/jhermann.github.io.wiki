@@ -10,7 +10,9 @@ Links:
 
 
 ## After-Install Work
-
+* CCSM
+  * Install it :grinning: 
+  * Activate "Put" in "Window Management"
 * External checklists (decide yourself which points apply for you):
   * https://fixubuntu.com/
   * http://www.webupd8.org/2016/04/things-to-do-after-installing-ubuntu-1604-lts-xenial-xerus.html
