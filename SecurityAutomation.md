@@ -16,6 +16,8 @@
 
 ## Static Analysis
 * [Jenkins dependency-check-plugin](https://github.com/jenkinsci/dependency-check-plugin) – OWASP Dependency Checker that monitors Java libraries used in an application and reports if there are any known vulnerabilities (e.g. CVEs).
+ * [openstack/bandit](https://github.com/openstack/bandit) – Security linter designed to find common security issues in Python code, by static AST analysis.
+
 
 ## (Web) Appplication Security
 * [BDD Security](https://github.com/continuumsecurity/bdd-security) – Automated Security Tests for Web Applications.
