@@ -4,6 +4,8 @@
 is a tool to make "impress.js" presentations from reStructuredText.
 See its [documentation](https://hovercraft.readthedocs.org) for more.
 
+Also see https://github.com/Springerle/hovercraft-slides.
+
 ## Installation on Trusty
 
 ```sh
