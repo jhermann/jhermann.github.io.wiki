@@ -16,7 +16,8 @@ Welcome to the jhermann.github.io wiki!
 * [Hg](https://github.com/jhermann/jhermann.github.io/wiki/MercurialHg)
 * [Ansible](https://github.com/jhermann/jhermann.github.io/wiki/Ansible)
 * [Puppet](https://github.com/jhermann/jhermann.github.io/wiki/Puppet)
-* [Hovercraft!](https://github.com/jhermann/jhermann.github.io/wiki/Hovercraft)
+* [Productivity Tools](https://github.com/jhermann/jhermann.github.io/wiki/ProductivityTools)
+  * [Hovercraft!](https://github.com/jhermann/jhermann.github.io/wiki/Hovercraft)
 
 *Web Development*
 * [Design Resources](https://github.com/jhermann/jhermann.github.io/wiki/WebDesignResources)
