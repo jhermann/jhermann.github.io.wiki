@@ -1,6 +1,7 @@
 # Python Essential Packages
 
-*Extra batteries…* See also [Awesome Python](https://github.com/vinta/awesome-python#awesome-python).
+*Extra batteries…* See also [Awesome Python](https://github.com/vinta/awesome-python#awesome-python)
+and https://github.com/jhermann/rudiments#other-packages.
 
 ## General Purpose
 
