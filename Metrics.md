@@ -61,6 +61,7 @@ DEB defaults:
   * https://github.com/etsy/skyline (Python, MIT)
   * https://github.com/etsy/oculus (Ruby, MIT)
 * https://github.com/eleme/banshee (Go + JS, MIT)
+* https://github.com/etsy/411 (PHP + JS, MIT)
 
 * https://github.com/wayfair/Graphite-Tattle (LAMP + Graphite|Ganglia)
 * https://github.com/vimeo/graph-explorer
