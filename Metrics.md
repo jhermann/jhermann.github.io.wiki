@@ -65,6 +65,7 @@ DEB defaults:
 
 * https://github.com/wayfair/Graphite-Tattle (LAMP + Graphite|Ganglia)
 * https://github.com/vimeo/graph-explorer
+* https://github.com/blue-yonder/tsfresh (Python) – Time series feature extraction.
 
 ## Dashboards
 
