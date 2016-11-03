@@ -39,4 +39,8 @@ gnome-terminal:
 
    You'll see your link-local network neighborhood replying, if the NIC and cabling works.
 * Check “resolv.conf” for proper DHCP data, otherwise call “dhclient -v” and make sure the DISCOVER requests are answered. If not, check your router / network setup.
+* Desktop background cannot be changed anymore / doesn't display:
 
+        gsettings set org.gnome.settings-daemon.plugins.background active true
+
+  http://askubuntu.com/a/595465/207711
