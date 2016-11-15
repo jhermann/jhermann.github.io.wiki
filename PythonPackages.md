@@ -6,7 +6,7 @@ and https://github.com/jhermann/rudiments#other-packages.
 ## General Purpose
 
  * For *templating* use [Jinja2](http://jinja.pocoo.org/), unless you have compelling reasons for another choice (and there are many); [pystache](https://github.com/defunkt/pystache) can be used for pure logic-less templates.
- * [Arrow](http://arrow.readthedocs.org/en/latest/) – Better dates and times for Python.
+ * [Arrow](http://arrow.readthedocs.org/en/latest/) – Better dates and times for Python. See also [pendulum](https://github.com/sdispater/pendulum).
 
 
 ## Terminal Applications
