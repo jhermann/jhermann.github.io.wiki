@@ -11,3 +11,22 @@ docker pull ‹image› | Download an image into the local cache.
 docker inspect ‹name› | Show info about one specific (named) container.
 docker top ‹name› | List processes *within* a running container.
 docker exec -it ‹name› /bin/bash | Open a shell.
+
+## Container ⇔ Host Data Exchange
+
+Exchange data in `$PWD` with a container via a volume:
+
+    docker run --rm -it -u $(id -u):$(id -g) -v "${PWD}:/data" -w "/data" debian:8 touch testfile
+
+Copy created stuff out of a container (builder pattern):
+
+```sh
+name="foo-$$"
+docker run --name $name builder-image script/build path/to/artifact
+docker cp $name:path/to/artifact artifact
+docker stop $name
+docker rm $name
+```
+
+Use `docker create -i …` followed by `docker cp` and `docker start -ai` to get data into the container.
+See [this post](http://blog.slashdeploy.com/2016/11/07/docker-build-container-pattern/) for more.
