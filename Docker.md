@@ -30,3 +30,9 @@ docker rm $name
 
 Use `docker create -i …` followed by `docker cp` and `docker start -ai` to get data into the container.
 See [this post](http://blog.slashdeploy.com/2016/11/07/docker-build-container-pattern/) for more.
+
+
+## Tooling
+
+* [GitLab CI Docker Integration](https://docs.gitlab.com/ce/ci/docker/README.html)
+* [GitLab Container Registry](https://about.gitlab.com/2016/05/23/gitlab-container-registry/)
