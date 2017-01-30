@@ -36,3 +36,15 @@ See [this post](http://blog.slashdeploy.com/2016/11/07/docker-build-container-pa
 
 * [GitLab CI Docker Integration](https://docs.gitlab.com/ce/ci/docker/README.html)
 * [GitLab Container Registry](https://about.gitlab.com/2016/05/23/gitlab-container-registry/)
+
+## Dockerfile Snippets
+
+**Unattended install**
+
+```sh
+RUN apt-get -y update -qq \
+    && DEBIAN_FRONTEND=noninteractive apt-get -y install WHATEVER \
+    && … \
+    && apt-get clean \
+    && rm -rf /var/lib/lists/apt/*
+```
