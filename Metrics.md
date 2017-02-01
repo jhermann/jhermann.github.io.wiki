@@ -56,6 +56,7 @@ DEB defaults:
 * https://hekad.readthedocs.org/en/latest/ (Go)
 * https://github.com/yahoo/egads (Java) – Extendible Generic Anomaly Detection System
 * https://github.com/influxdata/kapacitor (Go)
+* [StreamAlert: Real-time Data Analysis and Alerting](https://github.com/airbnb/streamalert) (Python, Airbnb)
 
 * http://codeascraft.com/2013/06/11/introducing-kale/
   * https://github.com/etsy/skyline (Python, MIT)
