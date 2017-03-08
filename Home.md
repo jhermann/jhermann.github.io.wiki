@@ -1,5 +1,7 @@
 Welcome to the jhermann.github.io wiki!
 
+* [Project Ideas](https://github.com/jhermann/jhermann.github.io/wiki/ProjectIdeas) – So many ideas, so little time…
+
 *Technology*
 * [Data Science / Visualization](https://github.com/jhermann/jhermann.github.io/wiki/DataScience)
 * [Metrics](https://github.com/jhermann/jhermann.github.io/wiki/Metrics)
