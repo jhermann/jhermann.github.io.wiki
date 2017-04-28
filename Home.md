@@ -25,6 +25,7 @@ Welcome to the jhermann.github.io wiki!
 
 *Web Development*
 * [Design Resources](https://github.com/jhermann/jhermann.github.io/wiki/WebDesignResources)
+* [[API Testing]]
 
 *Misc*
 * [Xenial Update Notes](https://github.com/jhermann/jhermann.github.io/wiki/XenialUpdateNotes)
