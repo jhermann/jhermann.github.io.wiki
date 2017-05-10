@@ -1,0 +1,14 @@
+## Specs
+
+* [Dapper, a Large-Scale Distributed Systems Tracing Infrastructure ](https://research.google.com/pubs/pub36356.html) (Google, 2010)
+* http://opentracing.io/
+
+## Software
+
+* https://github.com/openzipkin/zipkin
+  * https://github.com/hawkular/hawkular-apm
+  * Java integration: https://github.com/openzipkin/brave
+  * Akka integration: https://github.com/levkhomich/akka-tracing
+* https://github.com/spring-cloud/spring-cloud-sleuth
+* https://github.com/uber/jaeger
+* https://github.com/Comcast/money
