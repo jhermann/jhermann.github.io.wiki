@@ -13,7 +13,7 @@
 * [mittn](https://github.com/F-Secure/mittn) – Security test tool runner for test automation in CI.
 * [gauntlt](https://github.com/gauntlt/gauntlt) – A ruggedization framework that embodies the principle "be mean to your code".
 * [Mozilla Minion](https://github.com/mozilla/minion) – A security testing framework to bridge the gap between developers and security testers.
-* [Jackhammer](https://github.com/olacabs/jackhammer)
+* [Jackhammer](https://github.com/olacabs/jackhammer) – DevSecQA collaboration tool to report and propagate results of security scans performed asynchronously, using the OWASP pipeline project.
 
 ## Static Code / Project Analysis
 * [Jenkins dependency-check-plugin](https://github.com/jenkinsci/dependency-check-plugin) – OWASP Dependency Checker that monitors Java libraries used in an application and reports if there are any known vulnerabilities (e.g. CVEs).
