@@ -12,3 +12,4 @@
 * https://github.com/spring-cloud/spring-cloud-sleuth
 * https://github.com/uber/jaeger
 * https://github.com/Comcast/money
+* https://github.com/zalando/tracer
