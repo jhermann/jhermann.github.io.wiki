@@ -4,8 +4,9 @@ Welcome to the jhermann.github.io wiki!
 
 *Technology*
 * [Data Science / Visualization](https://github.com/jhermann/jhermann.github.io/wiki/DataScience)
-* [Metrics](https://github.com/jhermann/jhermann.github.io/wiki/Metrics)
-* [Docker](https://github.com/jhermann/jhermann.github.io/wiki/Docker)
+* [[Metrics]]
+* [[Distributed Tracing]]
+* [[Docker]]
 * [Data Formats](https://github.com/jhermann/jhermann.github.io/wiki/DataFormats)
 * [Security Automation](https://github.com/jhermann/jhermann.github.io/wiki/SecurityAutomation)
 * [Crypto Vaults](https://github.com/jhermann/jhermann.github.io/wiki/CryptoVaults)
@@ -18,8 +19,6 @@ Welcome to the jhermann.github.io wiki!
   * [Python Testing Tools, Tips & Tricks](https://github.com/jhermann/jhermann.github.io/wiki/PythonTesting)
 * [Go](https://github.com/jhermann/jhermann.github.io/wiki/GoLang)
 * [Hg](https://github.com/jhermann/jhermann.github.io/wiki/MercurialHg)
-* [Ansible](https://github.com/jhermann/jhermann.github.io/wiki/Ansible)
-* [Puppet](https://github.com/jhermann/jhermann.github.io/wiki/Puppet)
 * [Productivity Tools](https://github.com/jhermann/jhermann.github.io/wiki/ProductivityTools)
   * [Hovercraft!](https://github.com/jhermann/jhermann.github.io/wiki/Hovercraft)
 
@@ -27,7 +26,12 @@ Welcome to the jhermann.github.io wiki!
 * [Design Resources](https://github.com/jhermann/jhermann.github.io/wiki/WebDesignResources)
 * [[API Testing]]
 
-*Misc*
+*Admin / DevOps*
+
+* [[systemd Cheat Sheet]]
+* [Ansible](https://github.com/jhermann/jhermann.github.io/wiki/Ansible)
+* [Puppet](https://github.com/jhermann/jhermann.github.io/wiki/Puppet)
+
 * [Xenial Update Notes](https://github.com/jhermann/jhermann.github.io/wiki/XenialUpdateNotes)
 * [Trusty Update Notes](https://github.com/jhermann/jhermann.github.io/wiki/TrustyUpdateNotes)
 
