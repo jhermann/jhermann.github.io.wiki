@@ -8,7 +8,12 @@ In a nutshell, it tries to dominate the world as far as Linux systems are concer
 
 
 ## Units
-``man systemd.unit``
+
+* ``man systemd.unit``
+* Locations (Debian):
+  * ``/lib/systemd/system/$UNIT.service``
+  * ``/etc/systemd/system/$UNIT.service``
+  * ``/etc/systemd/system/$UNIT.service.d/….conf``
 
 ### Environment
 
