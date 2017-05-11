@@ -1,0 +1,45 @@
+systemd is a system and service manager for Linux, compatible with SysV and LSB init scripts. systemd provides aggressive parallelization capabilities, uses socket and D-Bus activation for starting services, offers on-demand starting of daemons, keeps track of processes using Linux control groups, supports snapshotting and restoring of the system state, maintains mount and auto mount points and implements an elaborate transactional dependency-based service control logic.
+
+In a nutshell, it tries to dominate the world as far as Linux systems are concerned. :wink: 
+
+* [Project Home](https://freedesktop.org/wiki/Software/systemd/)
+* [Wikipedia](https://en.wikipedia.org/wiki/Systemd)
+* [Arch Linux Wiki](https://wiki.archlinux.org/index.php/Systemd)
+
+
+## Units
+``man systemd.unit``
+
+### Environment
+
+* ``EnvironmentFile`` always trumps ``Environment``
+* ``EnvironmentFile`` directives are read in order (i.e. later definitions win)
+* Definitions in ``EnvironmentFile``s are read late (after the first service fork), thus do not show up in ``systemctl show``
+
+### Drop-ins
+ * Go into ``/etc/systemd/system/$unit.service.d`` (Debian)
+ * Augment the unit definition that usually comes with a service package (or is installed by a CM tool)
+
+## How-Tos
+### Changing a systemd Service Unit
+
+The best way to change or augment the configuration of a systemd service is to use a ‘Drop-In’ file. For example, to increase the limit for open file handles above the system defaults, use this in a root shell:
+
+```sh
+unit=sentry-web
+
+# Change max. number of open files for ‘$unit’…
+mkdir -p /etc/systemd/system/$unit.service.d
+cat >/etc/systemd/system/$unit.service.d/limits.conf <<'EOF'
+[Service]
+LimitNOFILE=8192
+EOF
+
+systemctl daemon-reload
+systemctl restart $unit
+
+# Check that the changes are effective…
+systemctl cat $unit
+let $(systemctl show $unit -p MainPID)
+cat "/proc/$MainPID/limits" | egrep 'Limit|files'
+```
