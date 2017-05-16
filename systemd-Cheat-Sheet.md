@@ -5,11 +5,12 @@ In a nutshell, it tries to dominate the world as far as Linux systems are concer
 * [Project Home](https://freedesktop.org/wiki/Software/systemd/)
 * [Wikipedia](https://en.wikipedia.org/wiki/Systemd)
 * [Arch Linux Wiki](https://wiki.archlinux.org/index.php/Systemd)
-
+* ``man systemd.index``
 
 ## Units
 
-* ``man systemd.unit``
+* ``man systemd.unit`` – Unit configuration reference.
+* ``man systemd.directives`` – Index of configuration directives (man page for each directive).
 * Locations (Debian):
   * ``/lib/systemd/system/$UNIT.service``
   * ``/etc/systemd/system/$UNIT.service``
