@@ -23,6 +23,7 @@ In a nutshell, it tries to dominate the world as far as Linux systems are concer
   * ``$var`` and ``${var}`` are different (the latter behaves like implicitly double-quoted)
   * Use ``$$`` to escape a dollar sign (e.g. for use with ``bash -c``)
   * ``%``, ``;``, ``\``, and quotes are also special
+  * Consequently, ``ExecStartPre=/usr/bin/test -n "${FOO}"`` is wrong, because the quotes are passed literally to ``test`` – omit them, the ``${…}`` syntax already passes the variable as a single argument!
 
 ### Environment
 
