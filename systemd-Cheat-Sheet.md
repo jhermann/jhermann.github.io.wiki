@@ -5,6 +5,7 @@ In a nutshell, it tries to dominate the world as far as Linux systems are concer
 * [Project Home](https://freedesktop.org/wiki/Software/systemd/)
 * [Wikipedia](https://en.wikipedia.org/wiki/Systemd)
 * [Arch Linux Wiki](https://wiki.archlinux.org/index.php/Systemd)
+* [Understanding systemd Units and Unit Files](https://www.digitalocean.com/community/tutorials/understanding-systemd-units-and-unit-files) (DigitalOcean)
 * ``man systemd.index``
 
 ## Units
