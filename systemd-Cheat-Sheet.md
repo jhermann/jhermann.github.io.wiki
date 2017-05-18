@@ -30,6 +30,8 @@ In a nutshell, it tries to dominate the world as far as Linux systems are concer
 * ``EnvironmentFile`` always trumps ``Environment``
 * ``EnvironmentFile`` directives are read in order (i.e. later definitions win)
 * Definitions in ``EnvironmentFile``s are read late (after the first service fork), thus do not show up in ``systemctl show``
+* Prefer drop-in files containing ``Environment`` directives over ``EnvironmentFile`` (see directly above for one of the reasons why)
+* Set global values via ``systemctl set-environment`` (visible to *all* units after a restart)
 
 ### Drop-ins
  * Go into ``/etc/systemd/system/$unit.service.d`` (Debian); that directory should never be empty!
