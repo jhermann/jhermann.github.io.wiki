@@ -23,7 +23,7 @@ In a nutshell, it tries to dominate the world as far as Linux systems are concer
 * Definitions in ``EnvironmentFile``s are read late (after the first service fork), thus do not show up in ``systemctl show``
 
 ### Drop-ins
- * Go into ``/etc/systemd/system/$unit.service.d`` (Debian)
+ * Go into ``/etc/systemd/system/$unit.service.d`` (Debian); that directory should never be empty!
  * Augment the unit definition that usually comes with a service package (or is installed by a CM tool)
 
 ## How-Tos
