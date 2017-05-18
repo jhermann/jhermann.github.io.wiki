@@ -17,6 +17,12 @@ In a nutshell, it tries to dominate the world as far as Linux systems are concer
   * ``/etc/systemd/system/$UNIT.service``
   * ``/etc/systemd/system/$UNIT.service.d/….conf``
 
+### Pitfalls
+* Unit files are *not* INI files (e.g. ``Exec*`` needs a backslash escape for line continuation)
+* ``Exec*`` are **not** shell command lines (just *similar*), see [Command lines](https://www.freedesktop.org/software/systemd/man/systemd.service.html#Command%20lines) in the man page
+  * ``$var`` and ``${var}`` are different (the latter behaves like implicitly double-quoted)
+  * Use ``$$`` to escape a dollar sign (e.g. for use with ``bash -c``)
+
 ### Environment
 
 * ``EnvironmentFile`` always trumps ``Environment``
