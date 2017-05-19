@@ -38,6 +38,19 @@ In a nutshell, it tries to dominate the world as far as Linux systems are concer
  * Augment the unit definition that usually comes with a service package (or is installed by a CM tool)
 
 ## How-Tos
+
+### Getting the Environment Settings for a Unit
+
+Assuming you have no single quotes in the values of your variables,
+this command copies them into the current process environment, 
+e.g. for use by helper scripts.
+
+```sh
+eval $(systemctl show $unit -p Environment | \
+       sed -re 's/^Environment=//' -e "s/=/='/g" \
+            -e "s/\\s(\\S+=)/' \\1/g" -e "s/\$/'/")
+```
+
 ### Changing a systemd Service Unit
 
 The best way to change or augment the configuration of a systemd service is to use a ‘Drop-In’ file. For example, to increase the limit for open file handles above the system defaults, use this in a root shell:
