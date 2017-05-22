@@ -15,3 +15,4 @@
 * https://github.com/uber/jaeger
 * https://github.com/Comcast/money
 * https://github.com/zalando/tracer
+* https://www.elastic.co/products/beats/packetbeat
