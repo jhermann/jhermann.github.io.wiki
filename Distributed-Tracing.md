@@ -10,6 +10,8 @@
   * Java integration: https://github.com/openzipkin/brave
   * Akka integration: https://github.com/levkhomich/akka-tracing
 * https://github.com/spring-cloud/spring-cloud-sleuth
+* https://linkerd.io/features/distributed-tracing-and-instrumentation/
+* https://lyft.github.io/envoy/docs/intro/arch_overview/tracing.html
 * https://github.com/uber/jaeger
 * https://github.com/Comcast/money
 * https://github.com/zalando/tracer
