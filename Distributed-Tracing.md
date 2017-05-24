@@ -16,3 +16,4 @@
 * https://github.com/Comcast/money
 * https://github.com/zalando/tracer
 * https://www.elastic.co/products/beats/packetbeat
+* https://github.com/istio/istio – Gain understanding of the dependencies between services and the nature and flow of traffic between them, providing the ability to quickly identify issues.
