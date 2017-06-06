@@ -1,0 +1,14 @@
+.. contents:: **Contents**
+    :local:
+
+Notifications
+-------------
+
+Less status emails…
+
+.. code::
+
+   notifications:
+     email:
+       on_success: never
+       on_failure: change
