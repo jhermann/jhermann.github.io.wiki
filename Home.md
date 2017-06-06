@@ -21,6 +21,8 @@ Welcome to the jhermann.github.io wiki!
 * [Hg](https://github.com/jhermann/jhermann.github.io/wiki/MercurialHg)
 * [Productivity Tools](https://github.com/jhermann/jhermann.github.io/wiki/ProductivityTools)
   * [Hovercraft!](https://github.com/jhermann/jhermann.github.io/wiki/Hovercraft)
+* [[Travis CI]] – Snippets for Travis CI configs
+* [[GitLab CI]] – The same for GitLab's CI runner
 
 *Web Development*
 * [Design Resources](https://github.com/jhermann/jhermann.github.io/wiki/WebDesignResources)
