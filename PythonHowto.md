@@ -42,4 +42,4 @@ USER_SITE: '/home/jhe/.local/lib/python3.5/site-packages' (exists)
 ENABLE_USER_SITE: True
 ```
 If enabled, the ``USER_SITE`` directory is added to ``sys.path``.
-Note that disabling ‘global’ packages in a virtualenv also includes those in the user site.
+Note that disabling ‘global’ packages in a virtualenv (``no-global-site-packages.txt``) also includes those in the user site.
