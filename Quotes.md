@@ -1,2 +1,2 @@
 ## (Dev)Ops
-> Building a pipeline to deliver change isn't about deploying constantly. It is about having the capability to deploy change when you have the business or operational need to do so. ~ Steven Murawski
+> Building a pipeline to deliver change isn't about deploying constantly. It is about having the capability to deploy change when you have the business or operational need to do so. <br/> *~ Steven Murawski*
