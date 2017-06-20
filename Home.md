@@ -14,7 +14,7 @@ Welcome to the jhermann.github.io wiki!
 * [Raspberry PI](https://github.com/jhermann/jhermann.github.io/wiki/RaspberryPI)
 
 *Tools / Coding*
-* [Python](https://github.com/jhermann/jhermann.github.io/wiki/PythonLang)
+* [[PythonIndex]]
   * [Python Essential Tooling](https://github.com/jhermann/jhermann.github.io/wiki/PythonTooling)
   * [Python Essential Packages](https://github.com/jhermann/jhermann.github.io/wiki/PythonPackages)
   * [Python Testing Tools, Tips & Tricks](https://github.com/jhermann/jhermann.github.io/wiki/PythonTesting)
