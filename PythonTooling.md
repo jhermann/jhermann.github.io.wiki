@@ -12,6 +12,7 @@ See also [Awesome Python](https://github.com/vinta/awesome-python#awesome-python
 ## Testing
  * pytest – Besides ``nose``, this is the tool people use. And it integrates seamlessly with ``tox``.
 
+See also [[PythonTesting]].
 
 ## Code Quality
 
