@@ -1,3 +1,5 @@
+[[PythonIndex]] · [[PythonTooling]]
+
 # Python Essential Packages
 
 *Extra batteries…* See also [Awesome Python](https://github.com/vinta/awesome-python#awesome-python)
