@@ -7,13 +7,19 @@
 * https://github.com/Springerle/dh-virtualenv-mold/
 
 ### Using fpm
-Packaging a current version of ``pip`` (using ``fpm 1.8.1``):
+Packaging a current version of ``pipsi`` for *Python 3* 
+(using [fpm 1.8.1](https://github.com/jhermann/priscilla/blob/master/fpm.sh)):
 
 ```sh
-fpm -s python -t deb --iteration 1 --category contrib/python \
+( umask 0022 && fpm \
+    -s python -t deb --iteration 1 --category contrib/python \
     --maintainer "$DEBFULLNAME <$DEBEMAIL>" \
-    --python-bin python3 --python-obey-requirements-txt \
-    --python-package-name-prefix python \
+    --python-bin python3 --python-package-name-prefix python3 \
+    --python-obey-requirements-txt \
     --python-pypi "$PIP_INDEX_URL" --log INFO \
-    pip
+    pipsi )
+
+dpkg-deb -c python3-pipsi_*_all.deb
+dpkg-deb -I python3-pipsi_*_all.deb
 ```
+
