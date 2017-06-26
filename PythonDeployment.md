@@ -17,8 +17,8 @@ pkgname=pipsi
     --maintainer "${DEBFULLNAME}${DEBFULLNAME:+ }<${DEBEMAIL:-$USER@$HOSTNAME}>" \
     --python-bin python3 --python-package-name-prefix python3 \
     --python-obey-requirements-txt --category contrib/python \
-    --python-pypi "$PIP_INDEX_URL" --log INFO \
-    $pkgname )
+    --python-pypi "${PIP_INDEX_URL:-https://pypi.python.org/simple}" \
+    --log INFO $pkgname )
 
 dpkg-deb -c python3-$pkgname_*_all.deb
 dpkg-deb -I python3-$pkgname_*_all.deb
