@@ -7,7 +7,12 @@
 * https://github.com/Springerle/dh-virtualenv-mold/
 
 ### Using fpm
-Packaging a current version of ``pipsi`` for *Python 3* 
+
+Besides using [dh-virtualenv](https://github.com/spotify/dh-virtualenv), ``fpm`` is another way to distribute Python software as an OS package. It is a more light-weight way of (re-)packaging a Python artifact, since it creates DEBs that adhere to the Debian policy, and all dependencies are expected in additional packages (i.e. it creates a fitting ``Depends:``). 
+
+If the packaged subject doesn't have too many dependencies, or those dependencies are already in the standard repositories, that is ok. Else you have to hunt them all down, and package them also. Which in turn can be one reason to use ``dh-virtualenv`` instead, since then it happens all in one go, and you also avoid possible version conflicts that can arise when each Python package has a DEB counterpart.
+
+As an example, this creates a DEB containing a current version of ``pipsi`` for *Python 3* 
 (using [fpm 1.8.1](https://github.com/jhermann/priscilla/blob/master/fpm.sh)):
 
 ```sh
@@ -23,4 +28,6 @@ pkgname=pipsi
 dpkg-deb -c python3-$pkgname_*_all.deb
 dpkg-deb -I python3-$pkgname_*_all.deb
 ```
+
+The package metadata includes ``Depends: python3-click, python3-virtualenv``, which both are standard packages (at least on *Ubuntu Xenial*), so our job is done here.
 
