@@ -46,14 +46,24 @@ Note that disabling ‘global’ packages in a virtualenv (``no-global-site-pack
 
 ## Stupid Magic Tricks :smirk_cat: 
 ### Switch to Python in a Shell Script
-When [something forces you to have a ``sh`` bang path](https://github.com/jordansissel/fpm/issues/1319), or you try to work around overly long bang paths…
+When [something forces you to have a ``sh`` bang path](https://github.com/jordansissel/fpm/issues/1319), or you try to work around overly long bang paths. Might also come in handy for purposes of boot-strapping on the shell level, before running Python code.
 
 ```console
-$ cat xmagic.py
+$ cat exec-magic.py 
 #!/bin/sh
-"""exec" /usr/bin/python3 "$0" "$@"""
+""":"
+    echo "Hi, this is $SHELL!"
+    exec /usr/bin/python3 "$0" "$@"
+
+    Rest of the doc string, not seen by ``sh``.
+"""
 import sys
-print("Hello from sh and Python {}!".format(sys.version.split()[0]))
-$ ./xmagic.py 
-Hello from sh and Python 3.5.2!
+import textwrap
+
+print("Hello from Python {}!".format(sys.version.split()[0]))
+print(textwrap.dedent(__doc__.split('\n\n', 1)[1]).strip())
+$ ./exec-magic.py 
+Hi, this is /bin/bash!
+Hello from Python 3.5.2!
+Rest of the doc string, not seen by ``sh``.
 ```
