@@ -52,18 +52,20 @@ When [something forces you to have a ``sh`` bang path](https://github.com/jordan
 $ cat exec-magic.py 
 #!/bin/sh
 """:"
-    echo "Hi, this is $SHELL!"
-    exec /usr/bin/python3 "$0" "$@"
+echo "Hi, this is $SHELL!"
+exec /usr/bin/python3 "$0" "$@"
+:
 
-    Rest of the doc string, not seen by ``sh``.
+The doc string, not seen by ``sh``.
 """
 import sys
-import textwrap
+
+__doc__ = __doc__.split('\n:\n', 1)[1].strip()
 
 print("Hello from Python {}!".format(sys.version.split()[0]))
-print(textwrap.dedent(__doc__.split('\n\n', 1)[1]).strip())
-$ ./exec-magic.py 
+print(__doc__)
+$ ./exec-magic.py
 Hi, this is /bin/bash!
 Hello from Python 3.5.2!
-Rest of the doc string, not seen by ``sh``.
+The doc string, not seen by ``sh``.
 ```
