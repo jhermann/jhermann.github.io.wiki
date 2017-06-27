@@ -43,3 +43,17 @@ ENABLE_USER_SITE: True
 ```
 If enabled, the ``USER_SITE`` directory is added to ``sys.path``.
 Note that disabling ‘global’ packages in a virtualenv (``no-global-site-packages.txt``) also includes those in the user site.
+
+## Stupid Magic Tricks :smirk_cat: 
+### Using the obscure '-x' option
+When [something forces you to have a ``sh`` bang path](https://github.com/jordansissel/fpm/issues/1319)…
+
+```console
+$ cat xmagic.py
+#!/bin/sh
+"""/usr/bin/python3" -x "$0" "$@" ; exit "$?"""
+import sys
+print("Hello from sh and Python {}!".format(sys.version.split()[0]))
+$ ./xmagic.py 
+Hello from sh and Python 3.5.2!
+```
