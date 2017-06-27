@@ -32,6 +32,27 @@ Use `docker create -i …` followed by `docker cp` and `docker start -ai` to get
 See [this post](http://blog.slashdeploy.com/2016/11/07/docker-build-container-pattern/) for more.
 
 
+## Installation
+See http://docs.master.dockerproject.org/engine/installation/linux/ubuntulinux/
+
+On *Xenial*:
+```sh
+apt-key adv --keyserver hkp://p80.pool.sks-keyservers.net:80 --recv-keys F76221572C52609D
+echo >/etc/apt/sources.list.d/docker.list "deb https://apt.dockerproject.org/repo ubuntu-xenial main"
+apt-get update
+apt-get purge docker lxc-docker
+apt-get install linux-image-extra-$(uname -r)
+apt-cache policy docker-engine
+
+apt-get install docker-engine
+service docker start
+docker run hello-world
+
+# docker group (be sure to know the security implications)
+groupadd docker
+adduser ADMIN_USER docker
+```
+
 ## Tooling
 
 * [GitLab CI Docker Integration](https://docs.gitlab.com/ce/ci/docker/README.html)
