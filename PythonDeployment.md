@@ -20,7 +20,7 @@ pkgname=pipsi
 ( umask 0022 && fpm \
     -s python -t deb --iteration 1 --vendor "Packaged with fpm" \
     --maintainer "${DEBFULLNAME}${DEBFULLNAME:+ }<${DEBEMAIL:-$USER@$HOSTNAME}>" \
-    --python-bin python3 --python-package-name-prefix python3 \
+    --python-bin python3 --python-pip pip3 --python-package-name-prefix python3 \
     --python-obey-requirements-txt --category contrib/python \
     --python-pypi "${PIP_INDEX_URL:-https://pypi.python.org/simple}" \
     --log INFO $pkgname )
@@ -30,4 +30,6 @@ dpkg-deb -I python3-$pkgname_*_all.deb
 ```
 
 The package metadata includes ``Depends: python3-click, python3-virtualenv``, which both are standard packages (at least on *Ubuntu Xenial*), so our job is done here.
+
+Make sure to include ``-python-pip``, else ``easy_install`` is used. :scream:
 
