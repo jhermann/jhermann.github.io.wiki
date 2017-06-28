@@ -35,7 +35,8 @@ See [this post](http://blog.slashdeploy.com/2016/11/07/docker-build-container-pa
 ## Installation
 See http://docs.master.dockerproject.org/engine/installation/linux/ubuntulinux/
 
-On *Xenial*:
+### Ubuntu Xenial
+
 ```sh
 apt-key adv --keyserver hkp://p80.pool.sks-keyservers.net:80 --recv-keys F76221572C52609D
 echo >/etc/apt/sources.list.d/docker.list "deb https://apt.dockerproject.org/repo ubuntu-xenial main"
@@ -51,6 +52,23 @@ docker run hello-world
 # docker group (be sure to know the security implications)
 groupadd docker
 adduser ADMIN_USER docker
+```
+
+## Relocate the Data Storage
+See https://docs.docker.com/engine/admin/systemd/
+```sh
+datadir=/mnt/data/docker
+mkdir -p $datadir
+chmod go=x $datadir
+
+test -f /etc/docker/daemon.json || cat >$_ <<.
+{
+    "graph": "$datadir",
+    "storage-driver": "overlay"
+}
+.
+systemctl daemon-reload
+systemctl restart docker
 ```
 
 ## Tooling
