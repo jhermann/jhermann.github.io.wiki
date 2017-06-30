@@ -36,6 +36,7 @@ In a nutshell, it tries to dominate the world as far as Linux systems are concer
 ### Drop-ins
  * Go into ``/etc/systemd/system/$unit.service.d`` (Debian); that directory should never be empty!
  * Augment the unit definition that usually comes with a service package (or is installed by a CM tool)
+ * To clear list-like settings (e.g. ``ExecStart``), first assign an *empty* value, then add your own entries.
 
 ## How-Tos
 
