@@ -67,7 +67,8 @@ chmod go=x $datadir
 test -f /etc/docker/daemon.json || cat >$_ <<.
 {
     "graph": "$datadir",
-    "storage-driver": "overlay"
+    "userns-remap": "default",
+    "storage-driver": "overlay2"
 }
 .
 systemctl daemon-reload
