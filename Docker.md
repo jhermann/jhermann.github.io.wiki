@@ -90,3 +90,6 @@ RUN apt-get -y update -qq \
     && apt-get clean \
     && rm -rf /var/lib/lists/apt/*
 ```
+
+## Links
+* https://developer.atlassian.com/blog/2015/03/docker-systemd-socket-activation/
