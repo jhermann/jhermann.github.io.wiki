@@ -19,7 +19,8 @@ journalctl -u docker.service \| lnav | Fancy Docker daemon log
 
 Exchange data in `$PWD` with a container via a volume:
 
-    docker run --rm -it -u $(id -u):$(id -g) -v "${PWD}:/data" -w "/data" debian:8 touch testfile
+    docker run --rm -it -u $(id -u):$(id -g) --userns host \
+               -v "${PWD}:/data" -w "/data" debian:8 touch testfile
 
 Copy created stuff out of a container (builder pattern):
 
