@@ -39,19 +39,23 @@ See [this post](http://blog.slashdeploy.com/2016/11/07/docker-build-container-pa
 
 
 ## Installation
-See http://docs.master.dockerproject.org/engine/installation/linux/ubuntulinux/
+See https://docs.docker.com/engine/installation/linux/docker-ce/ubuntu/#install-using-the-repository
 
 ### Ubuntu Xenial
 
 ```sh
-apt-key adv --keyserver hkp://p80.pool.sks-keyservers.net:80 --recv-keys F76221572C52609D
-echo >/etc/apt/sources.list.d/docker.list "deb https://apt.dockerproject.org/repo ubuntu-xenial main"
-apt-get update
-apt-get purge docker lxc-docker
-apt-get install linux-image-extra-$(uname -r)
-apt-cache policy docker-engine
+apt-get install linux-image-extra-$(uname -r) curl \
+                apt-transport-https ca-certificates software-properties-common
+curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -
 
-apt-get install docker-engine
+# use "edge" for monthly, or "testing" for danger seekers
+echo >/etc/apt/sources.list.d/docker.list \
+     "deb [arch=amd64] https://download.docker.com/linux/ubuntu xenial stable"
+
+apt-get update
+apt-get purge docker docker.io lxc-docker docker-engine
+
+apt-get install docker-ce
 service docker start
 docker run hello-world
 
