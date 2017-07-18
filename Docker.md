@@ -101,5 +101,23 @@ RUN apt-get -y update -qq \
     && rm -rf /var/lib/lists/apt/*
 ```
 
+## Other Code Snippets
+### Docker Detection
+```python
+@memoize
+def in_container():
+    """Are we running in a (Docker) container?"""
+    pid1_cgroups = '/proc/1/cgroup'
+    if not os.path.exists(pid1_cgroups):
+        return False
+
+    try:
+        with open(pid1_cgroups) as handle:
+            cgroups = [x.strip() for x in handle]
+        return not any(x.endswith(':/') or x.endswith(':/init.scope') for x in cgroups)
+    except EnvironmentError:
+        return True  # Assume we run in a restricted environment
+```
+
 ## Links
 * https://developer.atlassian.com/blog/2015/03/docker-systemd-socket-activation/
