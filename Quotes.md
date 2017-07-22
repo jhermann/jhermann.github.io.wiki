@@ -1,3 +1,5 @@
+* https://henrikwarne.com/2016/04/17/more-good-programming-quotes/
+
 ## Technology
 > Running after the next shiny tool/hype, the language you feel more comfortable with or the agile framework ‘du jour’, is meaningless in comparison with the overall company growth you seek, or should aspire to.
 > <br/> *~ Joel Bastos*
