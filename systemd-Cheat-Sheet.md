@@ -7,6 +7,7 @@ In a nutshell, it tries to dominate the world as far as Linux systems are concer
 * [Arch Linux Wiki](https://wiki.archlinux.org/index.php/Systemd)
 * [Understanding systemd Units and Unit Files](https://www.digitalocean.com/community/tutorials/understanding-systemd-units-and-unit-files) (DigitalOcean)
 * ``man systemd.index``
+* [systemd for Administrators, Part XX](http://0pointer.net/blog/projects/socket-activated-containers.html) – with links to previous parts.
 
 ## Units
 
@@ -74,3 +75,7 @@ systemctl cat $unit
 let $(systemctl show $unit -p MainPID)
 cat "/proc/$MainPID/limits" | egrep 'Limit|files'
 ```
+
+### Persistent Journal
+
+On Debian / Ubuntu: ``mkdir /var/log/journal``
