@@ -19,6 +19,18 @@ docker top ‹name› | List processes *within* a running container.
 docker exec -it ‹name› /bin/bash | Open a shell.
 journalctl -u docker.service \| lnav | Fancy Docker daemon log
 
+``docker inspect``
+
+    $ docker inspect \
+	  -f '{{.Config.Hostname}}'$'\t''{{.NetworkSettings.Networks.bridge.IPAddress}}' \
+	  $(docker ps -q)
+    d11b035211d7	192.168.122.3
+    264efbbebd71	192.168.122.2
+    $ docker inspect -f '{{ json .Config.Env }}' 264efbbebd71 | python -m json.tool
+    [
+        "PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"
+    ]
+
 ## Container ⇔ Host Data Exchange
 
 Exchange data in `$PWD` with a container via a volume:
