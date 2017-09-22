@@ -58,8 +58,8 @@ See https://docs.docker.com/engine/installation/linux/docker-ce/ubuntu/#install-
 ### Ubuntu Xenial
 
 ```sh
-apt-get install linux-image-extra-$(uname -r) curl \
-                apt-transport-https ca-certificates software-properties-common
+apt-get install linux-image-extra-$(uname -r) 
+apt-get install -yy curl apt-transport-https ca-certificates software-properties-common
 curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -
 
 # use "edge" for monthly, or "testing" for danger seekers
@@ -69,7 +69,7 @@ echo >/etc/apt/sources.list.d/docker.list \
 apt-get update
 apt-get purge docker docker.io lxc-docker docker-engine
 
-apt-get install docker-ce
+apt-get install -yy docker-ce
 service docker start
 docker run hello-world
 
