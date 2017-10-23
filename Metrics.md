@@ -6,6 +6,7 @@
 ## Specs
 
 * http://metrics20.org/spec/
+* https://github.com/RichiH/OpenMetrics/
 * http://opentracing.io/ [[Distributed Tracing]]
 * https://github.com/b/statsd_spec
 * https://github.com/vektra/logging-fields
