@@ -10,7 +10,7 @@ My cursory notes of the [PyCon.DE 2017](https://de.pycon.org/) talks I attended.
  * https://github.com/statsmodels/statsmodels
 
 ## billiger.de Data Ingestion
- * No good (pythonic) client lib!?
+ * Elasticsearch: No good (pythonic) client lib!?
    * Stick to the official client, es/elasticsearch are pretty much unmaintained
 
 ## Web Plugins
