@@ -1,3 +1,5 @@
+My cursory notes of the [PyCon.DE 2017](https://de.pycon.org/) talks I attended.
+
 ## Misc
  * https://de.pycon.org/schedule/
  * https://www.datacamp.com/community/tutorials/data-science-python-ide
@@ -10,3 +12,8 @@
 ## billiger.de Data Ingestion
  * No good (pythonic) client lib!?
    * Stick to the official client, es/elasticsearch are pretty much unmaintained
+
+## Web Plugins
+ * Standard setuptools entry points in a Django project
+ * With Django, use the built-in signalling
+ * Signal from templates to call plugins, and render their additional (sanitized) markup
