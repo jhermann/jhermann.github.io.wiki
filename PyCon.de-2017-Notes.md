@@ -12,6 +12,7 @@ My cursory notes of the [PyCon.DE 2017](https://de.pycon.org/) talks I attended.
 ## billiger.de Data Ingestion
  * Elasticsearch: No good (pythonic) client lib!?
    * Stick to the official client, es/elasticsearch are pretty much unmaintained
+   * Bulk operations are a bit ‘nicer’
 
 ## Web Plugins
  * Standard setuptools entry points in a Django project
