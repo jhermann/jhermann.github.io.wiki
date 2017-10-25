@@ -1,4 +1,5 @@
 ## Misc
+ * https://de.pycon.org/schedule/
  * https://www.datacamp.com/community/tutorials/data-science-python-ide
 
 ## DS Workflow
