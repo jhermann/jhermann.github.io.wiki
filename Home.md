@@ -2,6 +2,7 @@ Welcome to the jhermann.github.io wiki!
 
 * [Project Ideas](https://github.com/jhermann/jhermann.github.io/wiki/ProjectIdeas) – So many ideas, so little time…
 * [[Quotes]] – Smart things people say.
+* [[PyCon.de 2017 Notes]]
 
 *Technology*
 * [Data Science / Visualization](https://github.com/jhermann/jhermann.github.io/wiki/DataScience)
