@@ -15,5 +15,6 @@ My cursory notes of the [PyCon.DE 2017](https://de.pycon.org/) talks I attended.
 
 ## Web Plugins
  * Standard setuptools entry points in a Django project
+   * Iterate custom entry point to register apps and their URL space
  * With Django, use the built-in signalling
  * Signal from templates to call plugins, and render their additional (sanitized) markup
