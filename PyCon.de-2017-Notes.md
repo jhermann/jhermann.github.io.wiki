@@ -23,3 +23,13 @@ My cursory notes of the [PyCon.DE 2017](https://de.pycon.org/) talks I attended.
 ## Borg Backup
  * Bump it up the things-to-try list
  * It's Python, and seems to have a well-rounded feature set
+
+## dask – Keynote Day #2
+ * "Parallelize the Python Data Science Eco-System"
+ * Look at it! Readily solves certain kind of problems that are hard in PySpark et al.
+ * Some domains and tool integrations are mature, others are still experimental
+ * Very nice diagnostics and workload visualizations (web UI), and notebook integration
+ * API mimicry, in the best case just change some imports at the top of your code
+ * Easy setup to get a local grid working, start a scheduler and some worker processes, done
+ * Experimental stuff: ML integration, streamz, and more
+ * Works with other frameworks, e.g. `xgboost`, and deploys them on the fly
