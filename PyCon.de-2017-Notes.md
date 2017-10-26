@@ -19,3 +19,7 @@ My cursory notes of the [PyCon.DE 2017](https://de.pycon.org/) talks I attended.
    * Iterate custom entry point to register apps and their URL space
  * With Django, use the built-in signalling
  * Signal from templates to call plugins, and render their additional (sanitized) markup
+
+## Borg Backup
+ * Bump it up the things-to-try list
+ * It's Python, and seems to have a well-rounded feature set
