@@ -89,7 +89,10 @@ test -f /etc/docker/daemon.json || cat >$_ <<.
 {
     "graph": "$datadir",
     "userns-remap": "default",
-    "storage-driver": "overlay2"
+    "storage-driver": "overlay2",
+    "icc": false,
+    "userland-proxy": false,
+    "disable-legacy-registry": true
 }
 .
 systemctl daemon-reload
