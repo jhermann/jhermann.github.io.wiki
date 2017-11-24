@@ -6,6 +6,9 @@
 > <br/> The way to reduce the impact of defects is to find them as soon as they occur. Thus, the way to reduce waste due to defects is to test immediately, integrate often, and release to production as soon as possible.”
 > <br/> ~ *Mary Poppendieck*, Lean Software Development (2014)
 
+> “A common example is process as proxy. Good process serves you so you can serve customers. But if you’re not watchful, the process can become the thing. This can happen very easily in large organizations. The process becomes the proxy for the result you want. You stop looking at outcomes and just make sure you’re doing the process right. Gulp.”
+> <br/> ~ *Jeff Bezos*, [2016 Letter to Shareholders](https://www.amazon.com/p/feature/z6o9g6sysxur57t)
+
 ## Technology
 > Running after the next shiny tool/hype, the language you feel more comfortable with or the agile framework ‘du jour’, is meaningless in comparison with the overall company growth you seek, or should aspire to.
 > <br/> ~ *Joel Bastos*
