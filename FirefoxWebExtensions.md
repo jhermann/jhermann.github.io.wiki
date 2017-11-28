@@ -3,6 +3,7 @@
 ## Essentials
 * [Greassemonkey](http://www.greasespot.net/)
 * [Stylus](https://github.com/openstyles/stylus/)
+* Make sure `devtools.jsonview.enabled` has its default `true` value
 
 ## Browser UI / UX
 * [New Tab Tools](https://github.com/darktrojan/newtabtools)
@@ -18,6 +19,5 @@
 ## Tools / Productivity
 * [Emoji Helper](http://johannh.me/emoji-helper/)
 * [Copy as Markdown](https://github.com/chitsaou/copy-as-markdown)
-* [JSON Lite](https://addons.mozilla.org/en-US/firefox/addon/json-lite/) – Beautify API responses
 * [HTTP/2 Indicator](https://github.com/bsiegel/http2-indicator)
 * [HTTP Header Live](https://github.com/Nitrama/HTTP-Header-Live)
