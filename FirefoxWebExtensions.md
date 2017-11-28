@@ -1,0 +1,23 @@
+# Essential or Useful Firefox Web Extensions
+
+## Essentials
+* [Greassemonkey](http://www.greasespot.net/)
+* [Stylus](https://github.com/openstyles/stylus/)
+
+## Browser UI / UX
+* [New Tab Tools](https://github.com/darktrojan/newtabtools)
+* [Gesturefy](https://github.com/Robbendebiene/Gesturefy)
+* [Disable Autoplay for Youtube](https://mybrowseraddon.com/disable-autoplay.html)
+
+## Security
+* [uBlock Origin](https://github.com/gorhill/uBlock#ublock-origin)
+* [HTTPS Everywhere](https://www.eff.org/https-everywhere)
+* [Privacy Badger](https://www.eff.org/privacybadger)
+* [Ghostery](https://www.ghostery.com/)
+
+## Tools / Productivity
+* [Emoji Helper](http://johannh.me/emoji-helper/)
+* [Copy as Markdown](https://github.com/chitsaou/copy-as-markdown)
+* [JSON Lite](https://addons.mozilla.org/en-US/firefox/addon/json-lite/) – Beautify API responses
+* [HTTP/2 Indicator](https://github.com/bsiegel/http2-indicator)
+* [HTTP Header Live](https://github.com/Nitrama/HTTP-Header-Live)
