@@ -7,7 +7,7 @@
 
 ## Browser UI / UX
 * [New Tab Tools](https://github.com/darktrojan/newtabtools)
-* [Gesturefy](https://github.com/Robbendebiene/Gesturefy)
+* [Gesturefy](https://github.com/Robbendebiene/Gesturefy) – Use middle or left button on Linux / MacOS (default is `right`).
 * [Disable Autoplay for Youtube](https://mybrowseraddon.com/disable-autoplay.html)
 
 ## Security
