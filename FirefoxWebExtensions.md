@@ -1,4 +1,4 @@
-# Essential or Useful Firefox Web Extensions
+# All About Firefox Quantum Web Extensions
 
 ## Essentials
 * [Greassemonkey](http://www.greasespot.net/)
