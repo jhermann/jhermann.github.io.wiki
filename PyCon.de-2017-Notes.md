@@ -2,12 +2,17 @@ My cursory notes of the [PyCon.DE 2017](https://de.pycon.org/) talks I attended.
 
 ## Misc
  * https://de.pycon.org/schedule/
+ * https://reinout.vanrees.org/weblog/tags/pycon.html
  * https://www.datacamp.com/community/tutorials/data-science-python-ide
 
 ## DS Workflow
  * http://holoviews.org/
  * https://github.com/dask/dask
  * https://github.com/statsmodels/statsmodels
+
+## An Admin's Cornucopia
+ * https://de.pycon.org/schedule/talks/an-admin-s-cornucopia-python-is-more-than-just-a-better-bash/
+ * https://reinout.vanrees.org/weblog/2017/10/27/4-python-more-than-bash.html
 
 ## billiger.de Data Ingestion
  * Elasticsearch: No good (pythonic) client lib!?
