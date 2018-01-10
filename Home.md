@@ -21,6 +21,7 @@ Welcome to the jhermann.github.io wiki!
   * [Python Testing Tools, Tips & Tricks](https://github.com/jhermann/jhermann.github.io/wiki/PythonTesting)
 * [Go](https://github.com/jhermann/jhermann.github.io/wiki/GoLang)
 * [Hg](https://github.com/jhermann/jhermann.github.io/wiki/MercurialHg)
+* [[Command Line]]
 * [Productivity Tools](https://github.com/jhermann/jhermann.github.io/wiki/ProductivityTools)
   * [Hovercraft!](https://github.com/jhermann/jhermann.github.io/wiki/Hovercraft)
   * [[ttystudio]]
