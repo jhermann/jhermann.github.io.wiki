@@ -1,5 +1,10 @@
 * https://henrikwarne.com/2016/04/17/more-good-programming-quotes/
 
+## Culture
+
+> Organizational behavior is the combined output of the actions of individuals within the organization, and is a feedback loop. The only part of an organization you have control over is yourself. Your actions are the only lever you have to catalyze organizational change.
+> <br/> ~ *[Brian Knox](https://twitter.com/taotetek/status/963025093193601024)*
+
 ## Methods
 
 > “Anything that does not create value for a customer is waste. A part that is sitting around waiting to be used is waste. Making something that is not immediately needed is waste. Motion is waste. Transportation is waste. Waiting is waste. Any extra processing steps are waste. And of course defects are waste.
