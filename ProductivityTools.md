@@ -5,3 +5,6 @@
 
 ## Presentations
 * [Hovercraft!](https://github.com/jhermann/jhermann.github.io/wiki/Hovercraft)
+
+## DevOps / Deployment
+* See [[PythonDeployment]] for ``dh-virtualenv`` and ``fpm``
