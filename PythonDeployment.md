@@ -31,5 +31,5 @@ dpkg-deb -I python3-$pkgname_*_all.deb
 
 The package metadata includes ``Depends: python3-click, python3-virtualenv``, and both are standard packages (at least on *Ubuntu Xenial*), so our job is done here.
 
-Make sure to include ``-python-pip``, else ``easy_install`` is used. :scream:
+Make sure to include ``--python-pip``, else ``easy_install`` is used. :scream:
 
