@@ -25,6 +25,10 @@
 > Thinking about 2 years ahead is not only not particularly useful, but counterproductive. Any effort spent on that future comes with a serious opportunity cost — that effort could and should be spent improving your product in the now.
 > <br/> ~ *[Randy Shoup](https://codeburst.io/evolutionary-architecture-27dae14b323d)*
 
+> Many organizations are in the habit of turning the selection of tools and technologies into complicated projects in their own right. This comes from a belief that once a tool is chosen, switching to something else will be very expensive. This is pretty clearly a self-fulfilling prophecy.
+> Choose a reasonable set of tools to start with, ones that don’t create major barriers to getting things in place, and be ready to switch them out as you learn about how they work in the context of your project.
+> <br/> ~ *[kief.com](http://kief.com/tracer-bullet.html)*
+
 ## (Dev)Ops
 > Building a pipeline to deliver change isn't about deploying constantly. It is about having the capability to deploy change when you have the business or operational need to do so.
 > <br/> ~ *Steven Murawski*
