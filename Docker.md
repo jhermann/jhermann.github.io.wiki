@@ -55,16 +55,16 @@ See [this post](http://blog.slashdeploy.com/2016/11/07/docker-build-container-pa
 ## Installation
 See https://docs.docker.com/engine/installation/linux/docker-ce/ubuntu/#install-using-the-repository
 
-### Ubuntu Xenial
+### Ubuntu Xenial + Bionic
 
 ```sh
-apt-get install linux-image-extra-$(uname -r) 
+apt-get install linux-image-extra-$(uname -r)  # NOT on Bionic!
 apt-get install -yy curl apt-transport-https ca-certificates software-properties-common
 curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -
 
 # use "edge" for monthly, or "testing" for danger seekers
 echo >/etc/apt/sources.list.d/docker.list \
-     "deb [arch=amd64] https://download.docker.com/linux/ubuntu xenial stable"
+     "deb [arch=amd64] https://download.docker.com/linux/ubuntu $(lsb_release -cs) stable"
 
 apt-get update
 apt-get purge docker docker.io lxc-docker docker-engine
