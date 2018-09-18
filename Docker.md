@@ -31,6 +31,15 @@ journalctl -u docker.service \| lnav | Fancy Docker daemon log
         "PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"
     ]
 
+
+## Tooling
+
+* [GitLab CI Docker Integration](https://docs.gitlab.com/ce/ci/docker/README.html)
+* [GitLab Container Registry](https://about.gitlab.com/2016/05/23/gitlab-container-registry/)
+* [bcicen/ctop](https://github.com/bcicen/ctop) – Top-like interface for container metrics
+* [justone/dockviz](https://github.com/justone/dockviz) – Visualizing Docker data
+
+
 ## Container ⇔ Host Data Exchange
 
 Exchange data in `$PWD` with a container via a volume:
@@ -98,11 +107,6 @@ test -f /etc/docker/daemon.json || cat >$_ <<.
 systemctl daemon-reload
 systemctl restart docker
 ```
-
-## Tooling
-
-* [GitLab CI Docker Integration](https://docs.gitlab.com/ce/ci/docker/README.html)
-* [GitLab Container Registry](https://about.gitlab.com/2016/05/23/gitlab-container-registry/)
 
 ## Dockerfile Snippets
 
