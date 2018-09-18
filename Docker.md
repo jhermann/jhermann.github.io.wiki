@@ -110,14 +110,19 @@ systemctl restart docker
 
 ## Dockerfile Snippets
 
-**Unattended install**
+**DEB package install with UTF-8 locale**
 
 ```sh
-RUN apt-get -y update -qq \
-    && DEBIAN_FRONTEND=noninteractive apt-get -y install WHATEVER \
+ENV LANG=en_US.UTF-8
+RUN env LANG=C apt-get update -qq \
+    && env LANG=C DEBIAN_FRONTEND=noninteractive apt-get install \
+        -yqq --no-install-recommends -o Dpkg::Options::=--force-unsafe-io \
+        locales ca-certificates … \
+    && echo "$LANG UTF-8" >/etc/locale.gen \
+    && locale-gen --lang "$LANG" \
     && … \
     && apt-get clean \
-    && rm -rf /var/lib/lists/apt/*
+    && rm -rf "/var/lib/lists/apt"/*
 ```
 
 ## Other Code Snippets
