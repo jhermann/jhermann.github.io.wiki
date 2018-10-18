@@ -97,11 +97,14 @@ chmod go=x $datadir
 test -f /etc/docker/daemon.json || cat >$_ <<.
 {
     "graph": "$datadir",
-    "userns-remap": "default",
     "storage-driver": "overlay2",
     "icc": false,
     "userland-proxy": false,
-    "disable-legacy-registry": true
+    "bip": "100.64.0.0/16",
+    "fixed-cidr": "100.65.0.0/17",
+    "default-address-pools":[
+        {"base": "100.65.0.0/16", "size": 24}
+    ]
 }
 .
 systemctl daemon-reload
