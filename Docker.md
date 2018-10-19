@@ -85,6 +85,9 @@ docker run hello-world
 # docker group (be sure to know the security implications)
 groupadd docker
 adduser ADMIN_USER docker
+
+# In user shell (first install `pipsi`)
+pipsi install docker-compose
 ```
 
 ## Relocate the Data Storage
