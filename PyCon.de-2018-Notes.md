@@ -12,7 +12,7 @@
 * Binder
 * Distr. hyperparam search w/ sklearn + K8s
 * Lightning Day1:
-  * [Jupyter Notebook Best Practices](https://github.com/simtsc/nbbestpractices#jupyter-notebook-best-practices)
+  * [Jupyter Notebook Best Practices](https://github.com/simtsc/nbbestpractices#jupyter-notebook-best-practices) and *Timeseries Explorer* widget
   * [The best Python Videos](https://pythonlinks.info/) – Links in a tree, organized by topic
   * [bloomberg/bqplot](https://github.com/bloomberg/bqplot) – Plotting library for IPython/Jupyter Notebooks
   * https://github.com/QuantStack/xtensor-python
