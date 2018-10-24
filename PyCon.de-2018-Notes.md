@@ -1,3 +1,6 @@
+* https://de.pycon.org/schedule/
+* See also [[PyCon.de 2017 Notes]].
+
 ## Watched
 * Topic Models (NLP)
   * Data flow from text corpus (hotel reviews) via word embedding to topic clusters and ranking
@@ -6,8 +9,9 @@
 * Active Learning – Semi-supervised Classifiers
 * Understanding Connections using NetworkX
 * Binder
-* Ditr. Hyperparam search w/ sklearn+K8s
+* Distr. hyperparam search w/ sklearn + K8s
 * Lightning Day1:
+  * [Jupyter Notebook Best Practices](https://github.com/simtsc/nbbestpractices#jupyter-notebook-best-practices)
   * [The best Python Videos](https://pythonlinks.info/) – Links in a tree, organized by topic
   * [bloomberg/bqplot](https://github.com/bloomberg/bqplot) – Plotting library for IPython/Jupyter Notebooks
   * https://github.com/QuantStack/xtensor-python
