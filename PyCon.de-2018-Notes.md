@@ -28,3 +28,13 @@
 * Selinon task flows
 * Productionizing your ML code
 * Better code w/ type annotations
+
+## Topics
+### Geo Data
+* [Toblerity/Shapely](https://github.com/Toblerity/Shapely) – Manipulation and analysis of geometric objects
+* [Toblerity/Fiona](https://github.com/Toblerity/Fiona) – Python wrapper for vector data access functions from the OGR library
+* [Toblerity/rtree](https://github.com/Toblerity/rtree) – Rtree is a ctypes Python wrapper of libspatialindex that provides a number of advanced spatial indexing features
+* [geopandas/geopandas](https://github.com/geopandas/geopandas) – Python tools for geographic data
+* [mapbox/rasterio](https://github.com/mapbox/rasterio) – Rasterio reads and writes geospatial raster datasets
+* [jswhit/pyproj](https://github.com/jswhit/pyproj) – Python interface to PROJ4 library for cartographic transformations
+* [python-visualization/folium](https://github.com/python-visualization/folium) – Python data in Leaflet.js maps
