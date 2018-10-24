@@ -8,6 +8,7 @@
 * Role of DSLs in ML
 * Active Learning – Semi-supervised Classifiers
 * Understanding Connections using NetworkX
+  * [Understanding Agent Connections Using NetworkX](https://docs.google.com/presentation/d/1m0TQurUZ1ZUD4mGUHEJe1BlB_b_pGfcL_kFymO5qCXY/mobilepresent#slide=id.gc6f9e470d_0_0) (Google Slides)
 * Binder
 * Distr. hyperparam search w/ sklearn + K8s
 * Lightning Day1:
