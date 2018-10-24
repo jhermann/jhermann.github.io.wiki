@@ -1,5 +1,7 @@
 My cursory notes of the [PyCon.DE 2017](https://de.pycon.org/) talks I attended.
 
+See also [[PyCon.de 2018 Notes]].
+
 ## Misc
  * https://de.pycon.org/schedule/
  * https://reinout.vanrees.org/weblog/tags/pycon.html
