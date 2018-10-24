@@ -1,5 +1,7 @@
 ## Watched
 * Topic Models (NLP)
+  * Data flow from text corpus (hotel reviews) via word embedding to topic clusters and ranking
+  * JS visualization of complex / big graphs
 * Role of DSLs in ML
 * Active Learning – Semi-supervised Classifiers
 * Understanding Connections using NetworkX
