@@ -1,10 +1,21 @@
 * https://de.pycon.org/schedule/
 * See also [[PyCon.de 2017 Notes]].
 
+## Slides (unsorted)
+* https://de.pycon.org/files/opening-slides.pdf
+* https://slides.com/thomaswaldmann/moin2018#/
+* https://speakerdeck.com/matrixise/whats-new-in-python-3-dot-7
+* http://th-mayer.de/pycon2018/
+* https://igordavydenko.com/talks/de-pycon-2018/
+* https://speakerdeck.com/rdorgueil/bonobo-airflow-and-grafana-to-visualize-your-business
+* https://speakerdeck.com/yennycheung/washing-away-code-smells
+* https://speakerdeck.com/valeriomaggio/reproducibility-and-selection-bias-in-machine-learning
+
 ## Watched
 * Topic Models (NLP)
   * Data flow from text corpus (hotel reviews) via word embedding to topic clusters and ranking
   * JS visualization of complex / big graphs
+  * http://th-mayer.de/pycon2018/
 * Role of DSLs in ML
 * Active Learning – Semi-supervised Classifiers
 * Understanding Connections using NetworkX
@@ -13,13 +24,14 @@
 * Distr. hyperparam search w/ sklearn + K8s
 * Big Data Systems Performance
   * [ibis-project/ibis](https://github.com/ibis-project/ibis) – A pandas-like deferred expression system, with first-class SQL support (Impala, PostgreSQL, SQLite, …)
-* [zopefoundation/ZODB](https://github.com/zopefoundation/ZODB) – Python object-oriented graph database
+* [zopefoundation/ZODB](https://github.com/zopefoundation/ZODB) – Python object-oriented hierarchical database of pickled objects
   * https://github.com/clozinski
   * Example: https://PythonLinks.info
   * [Cromlech WEB Framework](https://github.com/Cromlech)
   * [zopefoundation/ZEO](https://github.com/zopefoundation/ZEO) – ZODB Client-Server framework
   * [Nexedi/neoppod](https://github.com/nexedi/neoppod) – Distributed, redundant and transactional storage for ZODB
   * [zerodb/zerodb](https://github.com/zerodb/zerodb) *unmaintained* – ZeroDB is an end-to-end encrypted database, where data can be stored and queried on untrusted database servers without ever exposing the encryption key
+  * Modern graph DBs: https://github.com/arangodb/arangodb/ (C++) · https://github.com/neo4j/neo4j (Java)
 * Interactive Viz. with Bokeh
 * Lightning Day1:
   * [Jupyter Notebook Best Practices](https://github.com/simtsc/nbbestpractices#jupyter-notebook-best-practices) and *Timeseries Explorer* widget
