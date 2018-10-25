@@ -11,6 +11,16 @@
   * [Understanding Agent Connections Using NetworkX](https://docs.google.com/presentation/d/1m0TQurUZ1ZUD4mGUHEJe1BlB_b_pGfcL_kFymO5qCXY/mobilepresent#slide=id.gc6f9e470d_0_0) (Google Slides)
 * Binder
 * Distr. hyperparam search w/ sklearn + K8s
+* Big Data Systems Performance
+  * [ibis-project/ibis](https://github.com/ibis-project/ibis) – A pandas-like deferred expression system, with first-class SQL support (Impala, PostgreSQL, SQLite, …)
+* [zopefoundation/ZODB](https://github.com/zopefoundation/ZODB) – Python object-oriented graph database
+  * https://github.com/clozinski
+  * Example: https://PythonLinks.info
+  * [Cromlech WEB Framework](https://github.com/Cromlech)
+  * [zopefoundation/ZEO](https://github.com/zopefoundation/ZEO) – ZODB Client-Server framework
+  * [Nexedi/neoppod](https://github.com/nexedi/neoppod) – Distributed, redundant and transactional storage for ZODB
+  * [zerodb/zerodb](https://github.com/zerodb/zerodb) *unmaintained* – ZeroDB is an end-to-end encrypted database, where data can be stored and queried on untrusted database servers without ever exposing the encryption key
+* Interactive Viz. with Bokeh
 * Lightning Day1:
   * [Jupyter Notebook Best Practices](https://github.com/simtsc/nbbestpractices#jupyter-notebook-best-practices) and *Timeseries Explorer* widget
   * [The best Python Videos](https://pythonlinks.info/) – Links in a tree, organized by topic
