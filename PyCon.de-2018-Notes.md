@@ -51,10 +51,14 @@
 * Observe all your applications
   * Observability in DS/ML is just as important as elsewhere
 * Driving simulation & data analysis with Jupyter 
-* **Conversational chat bots**
-  * [RasaHQ/rasa_core: machine learning based dialogue engine for AI assistants](https://github.com/RasaHQ/rasa_core)
 
 ### Day 3
+* **Conversational chat bots**
+  * [RasaHQ/rasa_core: machine learning based dialogue engine for AI assistants](https://github.com/RasaHQ/rasa_core)
+* Strongly typed datasets in a weakly typed world
+* Grammar of Graphics in Python
+  * Vega, Vega-lite, Altair
+* Combining PyTorch and TensorFlow for Deep Learning
 
 
 ## Talks I could not attend (⇒ watch the video)
@@ -81,6 +85,15 @@
 * Creating an inclusive corporate culture
 * Designing better drugs…
 * Where the heck is my memory?
+* Microservices from the trenches
+
+* Concurrency in Python - concepts, frameworks and best practices
+* Build text classification models ( CBOW and Skip-gram) with FastText in python
+* Enabling the chip technologies of tomorrow
+* Suggestions from Python and Solr
+* Prototyping to tested code
+* Cython to speed up your Python code
+* 3D Graphics in Python with Ratcave and Pyglet
 
 
 ## Topics
