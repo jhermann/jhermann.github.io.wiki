@@ -10,6 +10,10 @@
 * https://speakerdeck.com/rdorgueil/bonobo-airflow-and-grafana-to-visualize-your-business
 * https://speakerdeck.com/yennycheung/washing-away-code-smells
 * https://speakerdeck.com/valeriomaggio/reproducibility-and-selection-bias-in-machine-learning
+* https://sschwarzer.com/download/concurrency_pycon_de2018.pdf
+* https://github.com/david-woelfle/How_to_teach_space_invaders_to_your_computer
+* https://speakerdeck.com/yennycheung/pyconde-creating-an-inclusive-corporate-culture
+
 
 ## Watched
 ### Day 1
