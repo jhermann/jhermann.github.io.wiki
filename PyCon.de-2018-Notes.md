@@ -12,6 +12,7 @@
 * https://speakerdeck.com/valeriomaggio/reproducibility-and-selection-bias-in-machine-learning
 
 ## Watched
+### Day 1
 * Topic Models (NLP)
   * Data flow from text corpus (hotel reviews) via word embedding to topic clusters and ranking
   * JS visualization of complex / big graphs
@@ -22,6 +23,15 @@
   * [Understanding Agent Connections Using NetworkX](https://docs.google.com/presentation/d/1m0TQurUZ1ZUD4mGUHEJe1BlB_b_pGfcL_kFymO5qCXY/mobilepresent#slide=id.gc6f9e470d_0_0) (Google Slides)
 * Binder
 * Distr. hyperparam search w/ sklearn + K8s
+
+* Lightning Talks:
+  * [Jupyter Notebook Best Practices](https://github.com/simtsc/nbbestpractices#jupyter-notebook-best-practices) and *Timeseries Explorer* widget
+  * [The best Python Videos](https://pythonlinks.info/) – Links in a tree, organized by topic
+  * [bloomberg/bqplot](https://github.com/bloomberg/bqplot) – Plotting library for IPython/Jupyter Notebooks
+  * https://github.com/QuantStack/xtensor-python
+  * https://github.com/pybind/pybind11
+
+### Day 2
 * Big Data Systems Performance
   * [ibis-project/ibis](https://github.com/ibis-project/ibis) – A pandas-like deferred expression system, with first-class SQL support (Impala, PostgreSQL, SQLite, …)
 * [zopefoundation/ZODB](https://github.com/zopefoundation/ZODB) – Python object-oriented hierarchical database of pickled objects
@@ -33,12 +43,18 @@
   * [zerodb/zerodb](https://github.com/zerodb/zerodb) *unmaintained* – ZeroDB is an end-to-end encrypted database, where data can be stored and queried on untrusted database servers without ever exposing the encryption key
   * Modern graph DBs: https://github.com/arangodb/arangodb/ (C++) · https://github.com/neo4j/neo4j (Java)
 * Interactive Viz. with Bokeh
-* Lightning Day1:
-  * [Jupyter Notebook Best Practices](https://github.com/simtsc/nbbestpractices#jupyter-notebook-best-practices) and *Timeseries Explorer* widget
-  * [The best Python Videos](https://pythonlinks.info/) – Links in a tree, organized by topic
-  * [bloomberg/bqplot](https://github.com/bloomberg/bqplot) – Plotting library for IPython/Jupyter Notebooks
-  * https://github.com/QuantStack/xtensor-python
-  * https://github.com/pybind/pybind11
+* PyTorch
+  * TF and PyTorch *can* complement each other
+* **Apache Arrow**
+  * Efficiently share data frames across technologies (Python / Java) in memory
+* Code golfing – Nice fluff piece ☺
+* Observe all your applications
+  * Observability in DS/ML is just as important as elsewhere
+* Driving simulation & data analysis with Jupyter 
+* **Conversational chat bots**
+  * [RasaHQ/rasa_core: machine learning based dialogue engine for AI assistants](https://github.com/RasaHQ/rasa_core)
+
+### Day 3
 
 
 ## Talks I could not attend (⇒ watch the video)
@@ -50,6 +66,22 @@
 * Selinon task flows
 * Productionizing your ML code
 * Better code w/ type annotations
+
+* MLaaS: Deploy models as APIs
+* [python-bonobo/bonobo](https://github.com/python-bonobo/bonobo) – Extract Transform Load for Python 3.5+
+* Pants / PEX
+* ML: Reproducability and Selection Bias
+* DS complexity and solutions
+* Measuring the hay in the haystack (Bayesian Inference)
+* Beyond Jupyter – DS platform with Docker
+* Data Science meets Data Protection
+* Processing Geodata 
+* Docker for Pythonistas
+* Put your data on a map
+* Creating an inclusive corporate culture
+* Designing better drugs…
+* Where the heck is my memory?
+
 
 ## Topics
 ### ML Model Deployment
