@@ -52,6 +52,12 @@
 * Better code w/ type annotations
 
 ## Topics
+### ML Model Deployment
+* [onnx/onnx: Open Neural Network Exchange](https://github.com/onnx/onnx)
+* [KhronosGroup/NNEF-Registry: Neural Network Exchange Format](https://github.com/KhronosGroup/NNEF-Registry)
+* [oracle/graphpipe: Machine Learning Model Deployment Made Simple](https://github.com/oracle/graphpipe) – Protocol and collection of software designed to simplify machine learning model deployment and decouple it from framework-specific model implementations
+* [The EMNIST Dataset](https://www.nist.gov/itl/iad/image-group/emnist-dataset) – Set of handwritten character digits in a 28x28 pixel image format and dataset structure that directly matches the MNIST dataset
+
 ### Geo Data
 * [Toblerity/Shapely](https://github.com/Toblerity/Shapely) – Manipulation and analysis of geometric objects
 * [Toblerity/Fiona](https://github.com/Toblerity/Fiona) – Python wrapper for vector data access functions from the OGR library
