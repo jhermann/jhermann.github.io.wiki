@@ -1,4 +1,5 @@
 * https://de.pycon.org/schedule/
+* https://www.youtube.com/user/PyConDE/videos
 * See also [[PyCon.de 2017 Notes]].
 
 ## Slides (unsorted)
