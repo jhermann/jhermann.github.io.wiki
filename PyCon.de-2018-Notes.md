@@ -3,6 +3,7 @@
 * See also [[PyCon.de 2017 Notes]].
 
 ## Slides (unsorted)
+* https://github.com/rosen-group/conferences/tree/master/PyConDE/2018
 * https://de.pycon.org/files/opening-slides.pdf
 * https://slides.com/thomaswaldmann/moin2018#/
 * https://speakerdeck.com/matrixise/whats-new-in-python-3-dot-7
