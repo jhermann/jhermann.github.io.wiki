@@ -3,18 +3,36 @@
 * See also [[PyCon.de 2017 Notes]].
 
 ## Slides (unsorted)
-* https://github.com/rosen-group/conferences/tree/master/PyConDE/2018
+* https://atymo.me/projects/
+* https://atymo.me/pyconde2018/pyconde2018-pytz.html
+* https://cprohm.de/static/slides/IPyTestIntro.slides.html#/
 * https://de.pycon.org/files/opening-slides.pdf
-* https://slides.com/thomaswaldmann/moin2018#/
-* https://speakerdeck.com/matrixise/whats-new-in-python-3-dot-7
-* http://th-mayer.de/pycon2018/
-* https://igordavydenko.com/talks/de-pycon-2018/
-* https://speakerdeck.com/rdorgueil/bonobo-airflow-and-grafana-to-visualize-your-business
-* https://speakerdeck.com/yennycheung/washing-away-code-smells
-* https://speakerdeck.com/valeriomaggio/reproducibility-and-selection-bias-in-machine-learning
-* https://sschwarzer.com/download/concurrency_pycon_de2018.pdf
+* https://github.com/anandology/restful-apis
+* https://github.com/apaszke/talks/blob/master/PyCon_DE_2018.pdf
+* https://github.com/blue-yonder/thumbling
 * https://github.com/david-woelfle/How_to_teach_space_invaders_to_your_computer
+* https://github.com/fangohr/talk-pyconde-2018/blob/master/README.md
+* https://github.com/PatrikHlobil/PyConDe-2018---Interactive-Visualization-of-Traffic-Data-using-Bokeh
+* https://github.com/rosen-group/conferences/tree/master/PyConDE/2018
+* https://github.com/sasha0/ecommerce_platform_demo
+* https://github.com/selinon/misc/blob/master/presentations/2018-10-24-pyconde-karlsruhe.pdf (https://github.com/selinon/demo-deployment)
+* https://github.com/StephanErb/pexample
+* https://igordavydenko.com/talks/de-pycon-2018/
+* https://pythonlinks.info/presentations/zodbtalk.pdf
+* https://slides.com/thomaswaldmann/moin2018#/
+* https://speakerdeck.com/crepererum/strongly-typed-datasets-in-a-weakly-typed-world
+* https://speakerdeck.com/mahrz24/grammar-of-graphics-in-python
+* https://speakerdeck.com/matrixise/whats-new-in-python-3-dot-7
+* https://speakerdeck.com/rdorgueil/bonobo-airflow-and-grafana-to-visualize-your-business
+* https://speakerdeck.com/valeriomaggio/reproducibility-and-selection-bias-in-machine-learning
 * https://speakerdeck.com/yennycheung/pyconde-creating-an-inclusive-corporate-culture
+* https://speakerdeck.com/yennycheung/washing-away-code-smells
+* https://sschwarzer.com/download/concurrency_pycon_de2018.pdf
+* https://www.koenigsweg.com/koenigsweg/berater/ahendorf/index_ger.html
+* https://www.slideshare.net/FlorianWilhelm2/performance-evaluation-of-gans-in-a-semisupervised-ocr-use-case
+* https://www.slideshare.net/PatrickMuehlbauer/python-dependency-management-pyconde-2018
+* https://www.slideshare.net/xhochy/scalable-scientific-computing-with-dask (https://github.com/mrocklin/pydata-nyc-2018-tutorial)
+* http://th-mayer.de/pycon2018/
 
 
 ## Watched
@@ -56,7 +74,7 @@
 * Code golfing – Nice fluff piece ☺
 * Observe all your applications
   * Observability in DS/ML is just as important as elsewhere
-* Driving simulation & data analysis with Jupyter 
+* Driving simulation & data analysis with Jupyter
 
 ### Day 3
 * **Conversational chat bots**
@@ -85,7 +103,7 @@
 * Measuring the hay in the haystack (Bayesian Inference)
 * Beyond Jupyter – DS platform with Docker
 * Data Science meets Data Protection
-* Processing Geodata 
+* Processing Geodata
 * Docker for Pythonistas
 * Put your data on a map
 * Creating an inclusive corporate culture
