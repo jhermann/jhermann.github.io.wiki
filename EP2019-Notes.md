@@ -1,11 +1,8 @@
 # EuroPython 2019 in Basel
 
+[On Twitter](https://twitter.com/i/moments/1149043813899558912)
+
 ![CCB Entry](https://raw.githubusercontent.com/jhermann/jhermann.github.io/master/images/EP2019/Day1/CCB-Entry.jpg)
-
-#EuroPython 2019 in Basel
-
-https://raw.githubusercontent.com/jhermann/jhermann.github.io/master/images/EP2019/Day1/CCB-Entry.jpg
-
 
 ## Slides (unsorted)
 
