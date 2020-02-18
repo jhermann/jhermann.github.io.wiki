@@ -1,4 +1,4 @@
-_Diagrams as Code_ enable you to add concise visuals to your documentation that are easily maintained in version control and can often be converted to multiple output formats, possibly using different themes. They also open a path to **generate** those diagrams from exisitng information.
+_Diagrams as Code_ enable you to add concise visuals to your documentation that are easily maintained in version control and can often be converted to multiple output formats, possibly using different themes. They also open a path to **generate** those diagrams from existing information.
 
 ## Tools
  * See also [related projects](https://github.com/1and1/c4-notation#related-projects) at [1and1/c4-notation](https://github.com/1and1/c4-notation#readme)
