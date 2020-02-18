@@ -23,6 +23,7 @@ Welcome to the jhermann.github.io wiki!
 * [Hg](https://github.com/jhermann/jhermann.github.io/wiki/MercurialHg)
 * [[Command Line]]
 * [Productivity Tools](https://github.com/jhermann/jhermann.github.io/wiki/ProductivityTools)
+  * [[Diagrams as Code]]
   * [Hovercraft!](https://github.com/jhermann/jhermann.github.io/wiki/Hovercraft)
   * [[ttystudio]]
 * [[Travis CI]] – Snippets for Travis CI configs
