@@ -26,8 +26,10 @@ Welcome to the jhermann.github.io wiki!
   * [[Diagrams as Code]]
   * [Hovercraft!](https://github.com/jhermann/jhermann.github.io/wiki/Hovercraft)
   * [[ttystudio]]
-* [[Travis CI]] – Snippets for Travis CI configs
-* [[GitLab CI]] – The same for GitLab's CI runner
+* CI/CD:
+  * [[Travis CI]] – Snippets for Travis CI configs
+  * [[GitHub Actions]] – How to work with actions
+  * [[GitLab CI]] – The same for GitLab's CI runner
 
 *Web Development*
 * [Design Resources](https://github.com/jhermann/jhermann.github.io/wiki/WebDesignResources)
