@@ -1,3 +1,33 @@
+## CA Certs Handling
+
+To use the system CA cert bundle for ``pip`` and ``requests``, add this to your system setup (as ``root``):
+
+```sh
+cat >/etc/profile.d/py-ca-certs.sh <<'EOF'
+# Set environment for pip + requests to find combined root CA certs
+export PIP_CERT="/etc/ssl/certs/ca-certificates.crt"
+export REQUESTS_CA_BUNDLE="$PIP_CERT"
+EOF
+```
+
+The ``/etc`` path that works on Debian-like systems might differ for other distros, and *will* differ for macOS.
+
+If that does not help, brute-forcing it might:
+
+```sh
+ln -nfs "${PIP_CERT:?Set me\!}" "$(python3 -m certifi)"
+```
+
+Do this within an *activated* virtualenv. 
+
+Some Linux distributions do that by patching certifi's `where()`,
+in the system-wide ``python3-certifi`` package.
+
+> The version of certifi in this Debian package is patched to return
+> the location of Debian-provided CA certificates, instead of those
+> packaged by upstream.
+
+
 ## Update / install pip
 
 Read the [official installation documentation](https://pip.pypa.io/en/stable/installing/).
