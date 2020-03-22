@@ -17,3 +17,4 @@ _Diagrams as Code_ enable you to add concise visuals to your documentation that 
  * [Frimkron/Ascidia](https://github.com/Frimkron/Ascidia) – A command-line utility for rendering technical diagrams from ASCII art.
  * [bramp/js-sequence-diagrams](https://github.com/bramp/js-sequence-diagrams) – Draws simple SVG sequence diagrams from textual representation of the diagram.
  * [adrai/flowchart.js](https://github.com/adrai/flowchart.js/) – Draws simple SVG flow chart diagrams from textual representation of the diagram.
+ * [pmsipilot/docker-compose-viz](https://github.com/pmsipilot/docker-compose-viz) – Docker compose graph visualization.
