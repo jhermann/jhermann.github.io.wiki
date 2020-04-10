@@ -3,6 +3,7 @@ _Diagrams as Code_ enable you to add concise visuals to your documentation that 
 ## Tools
  * See also [related projects](https://github.com/1and1/c4-notation#related-projects) at [1and1/c4-notation](https://github.com/1and1/c4-notation#readme)
  * [robbie-cao/awesome-diagrams](https://github.com/robbie-cao/awesome-diagrams) – Awesome Diagram Tools.
+ * [Crashedmind/docdac](https://github.com/Crashedmind/docdac) – Documentation-Of-Code / Documentation-As-Code.
  * [yEd Graph Editor](https://www.yworks.com/products/yed) is not strictly ‘by code’, but stores `.graphml` files which are somewhat SCM-friendly.
  * Sphinx extensions:
    * [sphinx.ext.graphviz](https://www.sphinx-doc.org/en/master/usage/extensions/graphviz.html) – Add Graphviz graphs to Sphinx documents.
